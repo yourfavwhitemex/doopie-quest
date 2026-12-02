@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doopie Quest Media Kit</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+/* VOICE: a friendly field guide, bright and calm, written for people who'll share the game
+   IDEA: the explorer's notebook: key art first, then the facts, the creatures and the places
+   PICTURE: the trailer and the hills key art carry it; type and cards stay quiet
+   COLOUR and TYPE: Doodles core palette on Pink Bubble grey; Funnel Sans heads, Kumbh Sans body (Doodles Brand Guidelines 2025)
+   LAYOUT: logo and trailer up top with the fact sheet beside, then copy, features, region, screenshots, art */
+:root{--ink:#1C1A1F;--mute:#5E5560;--bg:#F2E7EA;--card:#fff;--petal:#FFB3E6;--sorbet:#FFC897;--lemon:#FFE780;--grass:#B3FFC7;--skies:#A1E9FF;--grape:#C5C5FF;--peach:#FFEAD2;--purple:#8B8BFF;
+  --r:16px;--shadow:0 10px 30px rgba(60,40,70,.12),0 2px 6px rgba(60,40,70,.06)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Kumbh Sans','Helvetica Neue',Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Funnel Sans','Helvetica Neue',Arial,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);margin:0 0 20px}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px}
+.band{padding:clamp(32px,5vw,72px) clamp(16px,4vw,40px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:linear-gradient(180deg,#A1E9FF 0%,#C5C5FF 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.logo{width:min(560px,100%);margin:0 0 6px}
+.tag{font-family:'Funnel Sans',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);margin:0 0 22px}
+.tv{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.tv video{width:100%;aspect-ratio:16/9}
+.cap{font-size:14px;color:var(--mute);margin-top:10px}
+.facts{background:var(--card);border-radius:24px;padding:22px 24px;box-shadow:var(--shadow)}
+.facts dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:15.5px}
+.facts dt{font-weight:600;color:var(--mute)}
+.facts dd{margin:0}
+.pitch{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:var(--peach);font-size:16px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.copy{background:var(--card);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.copy p{flex:1}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+button{font:600 15px 'Funnel Sans',sans-serif;border:0;border-radius:999px;padding:8px 16px;background:var(--ink);color:#fff;cursor:pointer;min-height:40px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.feat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.feat li{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.feat li:nth-child(6n+1){background:var(--grass)}.feat li:nth-child(6n+2){background:var(--skies)}.feat li:nth-child(6n+3){background:var(--lemon)}
+.feat li:nth-child(6n+4){background:var(--petal)}.feat li:nth-child(6n+5){background:var(--sorbet)}.feat li:nth-child(6n+6){background:var(--grape)}
+.region{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.region>div{background:var(--card);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow)}
+.sign{display:inline-block;font:600 12px 'Kumbh Sans',sans-serif;text-transform:uppercase;letter-spacing:.08em;background:var(--grape);border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.shots-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.shots-head h2{margin:0}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.shots figure{flex:0 0 min(720px,86vw);margin:0;scroll-snap-align:start;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.shots figcaption{padding:10px 14px;font-size:15px}
+.art{display:grid;grid-template-columns:1.2fr 1fr .9fr;gap:16px;align-items:start}
+.art figure{margin:0;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.art figure.logo-card{background:var(--peach);padding:18px}
+.art figcaption{padding:10px 14px;font-size:15px}
+.art a{color:var(--ink);font-weight:600}
+.note{font-size:15px;color:var(--mute);margin-top:16px}
+footer{padding:28px clamp(16px,4vw,40px) 40px;font-size:14px;color:var(--mute);text-align:center}
+@media (max-width:900px){.hero .wrap,.cols,.feat,.region,.art{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <img class="logo" src="logo.png" width="1440" height="576" alt="Doopie Quest logo: the Doodles wordmark above the words Doopie Quest">
+      <p class="tag">Catch them, feed them, watch them grow.</p>
+      <div class="tv"><video controls playsinline preload="metadata" poster="poster.jpg" src="trailer.mp4" aria-label="Doopie Quest trailer"></video></div>
+      <p class="cap" id="trailer-cap">Trailer, 40 seconds, 1920×1080, cut from real gameplay with the in-game music.</p>
+    </div>
+    <aside class="facts" aria-label="Fact sheet">
+      <h2 style="font-size:24px">Fact sheet</h2>
+      <dl>
+        <dt>Title</dt><dd>Doopie Quest</dd>
+        <dt>Genre</dt><dd>Creature collecting, turn-based battles, exploration</dd>
+        <dt>Platform</dt><dd>Web browser, desktop and phone</dd>
+        <dt>Controls</dt><dd>WASD or arrows, Shift to run, E to talk, X for the Dex. On phones: thumbstick and on-screen buttons.</dd>
+        <dt>Creatures</dt><dd>39 Doopie species, 128 forms</dd>
+        <dt>Players</dt><dd>1</dd>
+        <dt>Price</dt><dd>Free, no account</dd>
+        <dt>Saves</dt><dd>Progress kept in the browser</dd>
+        <dt>Setting</dt><dd>A pastel 3D region of towns, meadows, forest, lake, ridge and cave, plus the snowy Starfall Plateau.</dd>
+      </dl>
+      <p class="pitch">An explorer with a catcher on his backpack sets out to find, raise and evolve every Doopie in the region.</p>
+    </aside>
+  </div>
+</header>
+
+<section class="band"><div class="wrap">
+  <h2>Ready-to-use copy</h2>
+  <div class="cols" id="copy"></div>
+</div></section>
+
+<section class="band" style="background:#fff"><div class="wrap">
+  <h2>What makes it play</h2>
+  <ul class="feat">
+    <li><h3>128 forms to find</h3><p>39 Doopie species, each with its own animations and cry. Most evolve two or three times, and you can postpone an evolution until you're ready.</p></li>
+    <li><h3>The backpack catcher</h3><p>Weaken a wild Doopie, then pull it through the wand into the glass case on your back. If one faints, you still get a last chance to catch it.</p></li>
+    <li><h3>A five-way affinity wheel</h3><p>Bloom, Splash, Spark, Breeze and Pebble. Every affinity beats one and loses to another, so your party of six needs variety.</p></li>
+    <li><h3>Every Doopie has tastes</h3><p>25 foods, and each species has a favorite, flavors it likes and one it can't stand. Feeding raises stats, heals and earns XP.</p></li>
+    <li><h3>A real Dex</h3><p>A 3D viewer for every stage, hand-drawn character sheets, entries, evolution chains and where to find each one.</p></li>
+    <li><h3>Plays anywhere</h3><p>Desktop or phone, keyboard or touch. No install, no account; progress saves in the browser.</p></li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The region</h2>
+  <div class="region">
+    <div><span class="sign">Cloverdew Town</span><p>Wake up at home, visit Professor Maple's lab and choose Frae, Ellie or Pyon as your partner.</p></div>
+    <div><span class="sign">Petalpath Meadow</span><p>Tall grass, roaming Doopies, and your rival Juniper waiting at the north end of the route.</p></div>
+    <div><span class="sign">Mistlewood and Lake Lumi</span><p>Scout Fern in the trees, and Angler Coral on the dock across the Sunbridge.</p></div>
+    <div><span class="sign">Lilac Ridge</span><p>A canyon climb to Hiker Basil and the way to the cave.</p></div>
+    <div><span class="sign">Glimmer Hollow</span><p>The regional challenge against Warden Sable, deep in a glowing cave.</p></div>
+    <div><span class="sign">Starfall Plateau</span><p>Through the old blast door: a snowy outpost, a research station, Meteor Crater and Commander Nova at the launch site.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:#fff"><div class="wrap">
+  <div class="shots-head"><h2>Screenshots</h2><div><button id="prev" aria-label="Previous screenshot">Prev</button> <button id="next" aria-label="Next screenshot">Next</button></div></div>
+  <div class="shots" id="shots" tabindex="0" aria-label="Screenshots"></div>
+  <p class="note">1920×1080 PNG. Right-click or long-press any image to save it.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Logo and art</h2>
+  <div class="art">
+    <figure><img src="banner.png" width="1920" height="1080" alt="Banner: the explorer on a rainbow path through pastel hills, under the Doopie Quest logo"><figcaption><a href="banner.png" download>Banner</a>, 1920×1080</figcaption></figure>
+    <figure><img src="keyart.png" width="960" height="1280" alt="Key art: portrait crop of the explorer in the hills with the logo"><figcaption><a href="keyart.png" download>Key art</a>, 960×1280</figcaption></figure>
+    <div>
+      <figure class="logo-card"><img src="logo.png" width="1440" height="576" alt="Doopie Quest logo in black"><figcaption><a href="logo.png" download>Logo, black</a>, transparent PNG, 1440×576</figcaption></figure>
+      <figure class="logo-card" style="background:#8B8BFF;margin-top:16px"><img src="logo-white.png" width="1440" height="576" alt="Doopie Quest logo in white"><figcaption style="color:#fff"><a href="logo-white.png" download style="color:#fff">Logo, white</a>, transparent PNG, 1440×576</figcaption></figure>
+    </div>
+  </div>
+  <p class="note">Please use the logo as supplied: one color, no outline, aspect ratio kept.</p>
+</div></section>
+
+<footer>Doopie Quest. Doopies, the Doodle Dude explorer and the key art are supplied by the project owner; the Doodles name and logo belong to Doodles. Environment kits by Kenney and KayKit (CC0), effects by PVFX Foundry (CC0), fonts Funnel Sans and Kumbh Sans (SIL OFL), engine Three.js (MIT).</footer>
+
+<script>
+{
+const COPY=[
+ ['One line','Doopie Quest is a pastel 3D creature-collecting adventure in your browser: catch, feed and evolve 39 species of Doopies.'],
+ ['About 50 words','An explorer with a catcher on his backpack sets out across a pastel 3D region to find every Doopie. Battle wild ones in meadows, forests and caves, catch them in the glass case on your back, feed them foods they love, and evolve your party of six. Free in any browser, desktop or phone.'],
+ ['About 100 words','Doopie Quest is a creature-collecting adventure that runs in your browser. You play a Doodles explorer whose backpack holds a catcher and a glass case. Choose Frae, Ellie or Pyon as your partner, then head out through Cloverdew Town into meadows, forest, a lake, a canyon and a glowing cave. Battle wild Doopies on a five-way affinity wheel, weaken them, and pull them into your catcher. Every species has favorite and disliked foods, so feeding matters. 39 species and 128 forms fill the Doopie Dex, and beyond the cave the snowy Starfall Plateau waits. It plays on desktop or phone, and saves in the browser.']
+];
+const host=document.getElementById('copy');
+host.innerHTML=COPY.map((c,i)=>`<div class="copy"><div class="meta"><h3>${c[0]}</h3><button data-i="${i}">Copy</button></div><p>${c[1]}</p><span class="meta"><span>${c[1].split(/\s+/).length} words</span></span></div>`).join('');
+host.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;try{await navigator.clipboard.writeText(COPY[b.dataset.i][1]);b.textContent='Copied'}catch(_){b.textContent='Select the text'}setTimeout(()=>b.textContent='Copy',1600)});
+const SH=[["screenshot_1.png", "Cloverdew Town: heading out with your partner Doopie"], ["screenshot_2.png", "Petalpath Meadow: wild Doopies roam the grass"], ["screenshot_3.png", "A battle at Lake Lumi: Sprig uses Petal Pop"], ["screenshot_4.png", "The backpack catcher pulls a wild Doopie into the glass case"], ["screenshot_5.png", "Evolution: Sprig grows into its next stage"], ["screenshot_6.png", "The Doopie Dex: 3D viewer, character sheet views and evolution chain"]];
+const sh=document.getElementById('shots');
+sh.innerHTML=SH.map(s=>`<figure><img src="${s[0]}" width="1920" height="1080" alt="${s[1]}"><figcaption>${s[1]}</figcaption></figure>`).join('');
+const go=d=>{const f=sh.querySelector('figure');const w=f?f.getBoundingClientRect().width+16:300;sh.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(-1));document.getElementById('next').addEventListener('click',()=>go(1));
+sh.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
+}
+</script>
+</body>
+</html>
