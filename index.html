@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#A1E9FF">
+<title>Doopie Quest</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="loading" class="screen brandbg clouds">
+  <div class="title-top">
+    <img class="brandlogo" src="assets/brand/doodles-wordmark-black.png" alt="Doodles">
+    <h1 class="gametitle">Doopie Quest</h1>
+  </div>
+  <div class="title-bottom">
+    <div class="bar"><i id="load-bar"></i></div>
+    <div id="load-text">Loading…</div>
+  </div>
+  <noscript>Doopie Quest needs JavaScript.</noscript>
+</div>
+
+<div id="title" class="screen hidden brandbg hills">
+  <div class="title-top">
+    <img class="brandlogo" src="assets/brand/doodles-wordmark-black.png" alt="Doodles">
+    <h1 class="gametitle">Doopie Quest</h1>
+    <p class="subtitle">A creature-collecting adventure</p>
+  </div>
+  <div class="title-bottom">
+    <div class="title-buttons">
+      <button id="t-continue" class="btn primary">Continue</button>
+      <button id="t-new" class="btn">New game</button>
+      <button id="t-settings" class="btn ghost">Settings</button>
+    </div>
+    <div id="t-saveinfo" class="saveinfo"></div>
+    <div id="t-storage-warn" class="warn hidden">Saving isn't available in this browser. Progress will last only until you close the tab.</div>
+  </div>
+</div>
+
+<div id="hud" class="hidden">
+  <div id="hud-area"></div>
+  <div id="hud-quest" class="chip"></div>
+  <div id="hud-buttons">
+    <button id="b-dex" class="round dexbtn" aria-label="Doopie Dex" title="Doopie Dex">◉</button>
+    <button id="b-menu" class="round" aria-label="Menu">☰</button>
+    <button id="b-pause" class="round" aria-label="Pause">❚❚</button>
+  </div>
+  <div id="prompt" class="hidden"></div>
+  <div id="touch" class="hidden">
+    <div id="stick-zone"><div id="stick-base"><div id="stick-knob"></div></div></div>
+    <button id="b-action" class="act">A</button>
+  </div>
+</div>
+
+<div id="dialog" class="hidden">
+  <div class="speaker"></div>
+  <div class="text"></div>
+  <div class="choices"></div>
+  <div class="more">▼</div>
+</div>
+
+<div id="battle" class="hidden">
+  <div id="card-enemy" class="card"></div>
+  <div id="card-player" class="card"></div>
+  <div id="battle-bottom">
+    <div id="battle-msg"></div>
+    <div id="battle-actions"></div>
+  </div>
+</div>
+
+<div id="modal" class="hidden"><div class="panel"></div></div>
+<div id="overlay" class="hidden"><div class="panel"></div></div>
+<div id="toasts"></div>
+<div id="fade" class="hidden"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

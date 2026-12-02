@@ -1,0 +1,13 @@
+{
+  "name": "doopie-quest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Doopie Quest: catch, raise and evolve 39 Doopies in a pastel 3D creature-collecting adventure. A browser game.",
+  "scripts": {
+    "start": "node tests/serve.js",
+    "test": "node tests/playtest.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
