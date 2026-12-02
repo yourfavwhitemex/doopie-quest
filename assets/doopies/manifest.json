@@ -1,0 +1,2064 @@
+{
+  "name": "Doopie Dex \u2014 All Visible Stages",
+  "speciesCount": 39,
+  "stageCount": 128,
+  "format": [
+    "OBJ + MTL",
+    "GLB"
+  ],
+  "rigged": false,
+  "animated": false,
+  "axis": "OBJ and GLB Y-up, facing -Z",
+  "reference": "IMG_3876.jpeg",
+  "modelingNote": "Simplified artistically inferred reconstructions from small single-view drawings. Hidden geometry is not author-verified. No unknown question-mark stages have been invented.",
+  "models": [
+    {
+      "species": "QB",
+      "stage": 1,
+      "key": "qb_stage_01",
+      "directory": "models/qb/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 916,
+      "bounds": [
+        0.8207290172576904,
+        0.7238645553588867,
+        0.6157289743423462
+      ],
+      "rigged": false,
+      "objVertices": 858,
+      "objTriangles": 1696
+    },
+    {
+      "species": "QB",
+      "stage": 2,
+      "key": "qb_stage_02",
+      "directory": "models/qb/stage_02",
+      "bodyMeshCount": 10,
+      "triangles": 1796,
+      "bounds": [
+        1.0857288837432861,
+        0.7238645553588867,
+        1.5608644485473633
+      ],
+      "rigged": false,
+      "objVertices": 1700,
+      "objTriangles": 3336
+    },
+    {
+      "species": "QB",
+      "stage": 3,
+      "key": "qb_stage_03",
+      "directory": "models/qb/stage_03",
+      "bodyMeshCount": 16,
+      "triangles": 2894,
+      "bounds": [
+        1.5707290172576904,
+        0.7238645553588867,
+        1.5608644485473633
+      ],
+      "rigged": false,
+      "objVertices": 2732,
+      "objTriangles": 5364
+    },
+    {
+      "species": "CORY",
+      "stage": 1,
+      "key": "cory_stage_01",
+      "directory": "models/cory/stage_01",
+      "bodyMeshCount": 13,
+      "triangles": 3120,
+      "bounds": [
+        0.8760002851486206,
+        0.8711000084877014,
+        0.8860000371932983
+      ],
+      "rigged": false,
+      "objVertices": 2886,
+      "objTriangles": 5720
+    },
+    {
+      "species": "CORY",
+      "stage": 2,
+      "key": "cory_stage_02",
+      "directory": "models/cory/stage_02",
+      "bodyMeshCount": 10,
+      "triangles": 1760,
+      "bounds": [
+        1.5360004901885986,
+        1.136000156402588,
+        1.3281697034835815
+      ],
+      "rigged": false,
+      "objVertices": 1684,
+      "objTriangles": 3280
+    },
+    {
+      "species": "CORY",
+      "stage": 3,
+      "key": "cory_stage_03",
+      "directory": "models/cory/stage_03",
+      "bodyMeshCount": 12,
+      "triangles": 1920,
+      "bounds": [
+        1.5360004901885986,
+        1.3359999656677246,
+        1.6780492067337036
+      ],
+      "rigged": false,
+      "objVertices": 1860,
+      "objTriangles": 3600
+    },
+    {
+      "species": "CORY",
+      "stage": 4,
+      "key": "cory_stage_04",
+      "directory": "models/cory/stage_04",
+      "bodyMeshCount": 16,
+      "triangles": 2240,
+      "bounds": [
+        1.5360004901885986,
+        1.3359999656677246,
+        1.6780492067337036
+      ],
+      "rigged": false,
+      "objVertices": 2212,
+      "objTriangles": 4240
+    },
+    {
+      "species": "FRAE",
+      "stage": 1,
+      "key": "frae_stage_01",
+      "directory": "models/frae/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1520,
+      "bounds": [
+        1.3839253187179565,
+        0.806280255317688,
+        0.9960000514984131
+      ],
+      "rigged": false,
+      "objVertices": 1420,
+      "objTriangles": 2800
+    },
+    {
+      "species": "FRAE",
+      "stage": 2,
+      "key": "frae_stage_02",
+      "directory": "models/frae/stage_02",
+      "bodyMeshCount": 15,
+      "triangles": 2800,
+      "bounds": [
+        1.3839253187179565,
+        0.9086803197860718,
+        1.6110000610351562
+      ],
+      "rigged": false,
+      "objVertices": 2660,
+      "objTriangles": 5200
+    },
+    {
+      "species": "FRAE",
+      "stage": 3,
+      "key": "frae_stage_03",
+      "directory": "models/frae/stage_03",
+      "bodyMeshCount": 21,
+      "triangles": 4240,
+      "bounds": [
+        1.7539253234863281,
+        0.9086803197860718,
+        2.110999822616577
+      ],
+      "rigged": false,
+      "objVertices": 3992,
+      "objTriangles": 7840
+    },
+    {
+      "species": "FRAE",
+      "stage": 4,
+      "key": "frae_stage_04",
+      "directory": "models/frae/stage_04",
+      "bodyMeshCount": 23,
+      "triangles": 4284,
+      "bounds": [
+        1.7539253234863281,
+        0.9086803197860718,
+        2.110999822616577
+      ],
+      "rigged": false,
+      "objVertices": 4072,
+      "objTriangles": 7992
+    },
+    {
+      "species": "GHIDDO",
+      "stage": 1,
+      "key": "ghiddo_stage_01",
+      "directory": "models/ghiddo/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1360,
+      "bounds": [
+        1.07720947265625,
+        1.3081350326538086,
+        0.8560000658035278
+      ],
+      "rigged": false,
+      "objVertices": 1286,
+      "objTriangles": 2520
+    },
+    {
+      "species": "GHIDDO",
+      "stage": 2,
+      "key": "ghiddo_stage_02",
+      "directory": "models/ghiddo/stage_02",
+      "bodyMeshCount": 10,
+      "triangles": 1840,
+      "bounds": [
+        1.551973581314087,
+        1.565341830253601,
+        1.4357526302337646
+      ],
+      "rigged": false,
+      "objVertices": 1764,
+      "objTriangles": 3440
+    },
+    {
+      "species": "GHIDDO",
+      "stage": 3,
+      "key": "ghiddo_stage_03",
+      "directory": "models/ghiddo/stage_03",
+      "bodyMeshCount": 16,
+      "triangles": 3120,
+      "bounds": [
+        1.551973581314087,
+        1.565341830253601,
+        1.665752649307251
+      ],
+      "rigged": false,
+      "objVertices": 2962,
+      "objTriangles": 5800
+    },
+    {
+      "species": "GHIDDO",
+      "stage": 4,
+      "key": "ghiddo_stage_04",
+      "directory": "models/ghiddo/stage_04",
+      "bodyMeshCount": 28,
+      "triangles": 5840,
+      "bounds": [
+        2.196000099182129,
+        1.565341830253601,
+        1.665752649307251
+      ],
+      "rigged": false,
+      "objVertices": 5492,
+      "objTriangles": 10800
+    },
+    {
+      "species": "SALLY",
+      "stage": 1,
+      "key": "sally_stage_01",
+      "directory": "models/sally/stage_01",
+      "bodyMeshCount": 8,
+      "triangles": 1280,
+      "bounds": [
+        0.8960002660751343,
+        0.770657479763031,
+        0.656000018119812
+      ],
+      "rigged": false,
+      "objVertices": 1240,
+      "objTriangles": 2400
+    },
+    {
+      "species": "SALLY",
+      "stage": 2,
+      "key": "sally_stage_02",
+      "directory": "models/sally/stage_02",
+      "bodyMeshCount": 9,
+      "triangles": 1520,
+      "bounds": [
+        1.3160003423690796,
+        0.9220333695411682,
+        1.2360000610351562
+      ],
+      "rigged": false,
+      "objVertices": 1462,
+      "objTriangles": 2840
+    },
+    {
+      "species": "SALLY",
+      "stage": 3,
+      "key": "sally_stage_03",
+      "directory": "models/sally/stage_03",
+      "bodyMeshCount": 20,
+      "triangles": 3840,
+      "bounds": [
+        1.7568330764770508,
+        0.7590000033378601,
+        1.471000075340271
+      ],
+      "rigged": false,
+      "objVertices": 3636,
+      "objTriangles": 7120
+    },
+    {
+      "species": "GIO",
+      "stage": 1,
+      "key": "gio_stage_01",
+      "directory": "models/gio/stage_01",
+      "bodyMeshCount": 4,
+      "triangles": 676,
+      "bounds": [
+        0.9157289862632751,
+        0.7356644868850708,
+        0.41572895646095276
+      ],
+      "rigged": false,
+      "objVertices": 636,
+      "objTriangles": 1256
+    },
+    {
+      "species": "GIO",
+      "stage": 2,
+      "key": "gio_stage_02",
+      "directory": "models/gio/stage_02",
+      "bodyMeshCount": 4,
+      "triangles": 676,
+      "bounds": [
+        0.9157289862632751,
+        0.7356644868850708,
+        1.2657289505004883
+      ],
+      "rigged": false,
+      "objVertices": 636,
+      "objTriangles": 1256
+    },
+    {
+      "species": "GIO",
+      "stage": 3,
+      "key": "gio_stage_03",
+      "directory": "models/gio/stage_03",
+      "bodyMeshCount": 9,
+      "triangles": 1450,
+      "bounds": [
+        1.325864553451538,
+        1.2488644123077393,
+        1.655729055404663
+      ],
+      "rigged": false,
+      "objVertices": 1368,
+      "objTriangles": 2700
+    },
+    {
+      "species": "BETH",
+      "stage": 1,
+      "key": "beth_stage_01",
+      "directory": "models/beth/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 920,
+      "bounds": [
+        1.2024798393249512,
+        0.4259999990463257,
+        1.196000099182129
+      ],
+      "rigged": false,
+      "objVertices": 882,
+      "objTriangles": 1720
+    },
+    {
+      "species": "BETH",
+      "stage": 2,
+      "key": "beth_stage_02",
+      "directory": "models/beth/stage_02",
+      "bodyMeshCount": 13,
+      "triangles": 2640,
+      "bounds": [
+        1.416000247001648,
+        0.5851000547409058,
+        1.9282714128494263
+      ],
+      "rigged": false,
+      "objVertices": 2484,
+      "objTriangles": 4880
+    },
+    {
+      "species": "BETH",
+      "stage": 3,
+      "key": "beth_stage_03",
+      "directory": "models/beth/stage_03",
+      "bodyMeshCount": 15,
+      "triangles": 3120,
+      "bounds": [
+        1.7160001993179321,
+        0.5960000157356262,
+        1.9980000257492065
+      ],
+      "rigged": false,
+      "objVertices": 2928,
+      "objTriangles": 5760
+    },
+    {
+      "species": "PAM",
+      "stage": 1,
+      "key": "pam_stage_01",
+      "directory": "models/pam/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1520,
+      "bounds": [
+        0.976000189781189,
+        0.718999981880188,
+        1.2379999160766602
+      ],
+      "rigged": false,
+      "objVertices": 1420,
+      "objTriangles": 2800
+    },
+    {
+      "species": "PAM",
+      "stage": 2,
+      "key": "pam_stage_02",
+      "directory": "models/pam/stage_02",
+      "bodyMeshCount": 13,
+      "triangles": 2640,
+      "bounds": [
+        1.3960001468658447,
+        0.718999981880188,
+        1.8029999732971191
+      ],
+      "rigged": false,
+      "objVertices": 2484,
+      "objTriangles": 4880
+    },
+    {
+      "species": "PAM",
+      "stage": 3,
+      "key": "pam_stage_03",
+      "directory": "models/pam/stage_03",
+      "bodyMeshCount": 21,
+      "triangles": 4240,
+      "bounds": [
+        1.3960001468658447,
+        0.7860000133514404,
+        1.8029999732971191
+      ],
+      "rigged": false,
+      "objVertices": 3992,
+      "objTriangles": 7840
+    },
+    {
+      "species": "KRYSTAL",
+      "stage": 1,
+      "key": "krystal_stage_01",
+      "directory": "models/krystal/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 820,
+      "bounds": [
+        1.0369163751602173,
+        0.7812560200691223,
+        1.1455453634262085
+      ],
+      "rigged": false,
+      "objVertices": 766,
+      "objTriangles": 1500
+    },
+    {
+      "species": "KRYSTAL",
+      "stage": 2,
+      "key": "krystal_stage_02",
+      "directory": "models/krystal/stage_02",
+      "bodyMeshCount": 14,
+      "triangles": 1900,
+      "bounds": [
+        1.6049824953079224,
+        0.8361920118331909,
+        1.7714980840682983
+      ],
+      "rigged": false,
+      "objVertices": 1808,
+      "objTriangles": 3500
+    },
+    {
+      "species": "KRYSTAL",
+      "stage": 3,
+      "key": "krystal_stage_03",
+      "directory": "models/krystal/stage_03",
+      "bodyMeshCount": 18,
+      "triangles": 2540,
+      "bounds": [
+        1.6049824953079224,
+        0.8731920719146729,
+        1.7714980840682983
+      ],
+      "rigged": false,
+      "objVertices": 2428,
+      "objTriangles": 4700
+    },
+    {
+      "species": "NIBB",
+      "stage": 1,
+      "key": "nibb_stage_01",
+      "directory": "models/nibb/stage_01",
+      "bodyMeshCount": 4,
+      "triangles": 800,
+      "bounds": [
+        1.2921385765075684,
+        0.8320000171661377,
+        0.6195220947265625
+      ],
+      "rigged": false,
+      "objVertices": 754,
+      "objTriangles": 1480
+    },
+    {
+      "species": "NIBB",
+      "stage": 2,
+      "key": "nibb_stage_02",
+      "directory": "models/nibb/stage_02",
+      "bodyMeshCount": 8,
+      "triangles": 1720,
+      "bounds": [
+        1.215999960899353,
+        1.215999960899353,
+        1.4609999656677246
+      ],
+      "rigged": false,
+      "objVertices": 1646,
+      "objTriangles": 3240
+    },
+    {
+      "species": "NIBB",
+      "stage": 3,
+      "key": "nibb_stage_03",
+      "directory": "models/nibb/stage_03",
+      "bodyMeshCount": 15,
+      "triangles": 3040,
+      "bounds": [
+        0.9160000085830688,
+        2.079050064086914,
+        1.1610000133514404
+      ],
+      "rigged": false,
+      "objVertices": 2936,
+      "objTriangles": 5760
+    },
+    {
+      "species": "BLUB",
+      "stage": 1,
+      "key": "blub_stage_01",
+      "directory": "models/blub/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 1200,
+      "bounds": [
+        1.0360002517700195,
+        0.6230000257492065,
+        0.7160000205039978
+      ],
+      "rigged": false,
+      "objVertices": 1110,
+      "objTriangles": 2200
+    },
+    {
+      "species": "BLUB",
+      "stage": 2,
+      "key": "blub_stage_02",
+      "directory": "models/blub/stage_02",
+      "bodyMeshCount": 14,
+      "triangles": 2720,
+      "bounds": [
+        0.8660001754760742,
+        0.9438999891281128,
+        1.8910000324249268
+      ],
+      "rigged": false,
+      "objVertices": 2572,
+      "objTriangles": 5040
+    },
+    {
+      "species": "BLUB",
+      "stage": 3,
+      "key": "blub_stage_03",
+      "directory": "models/blub/stage_03",
+      "bodyMeshCount": 17,
+      "triangles": 3440,
+      "bounds": [
+        1.2660002708435059,
+        0.9438999891281128,
+        1.8910000324249268
+      ],
+      "rigged": false,
+      "objVertices": 3238,
+      "objTriangles": 6360
+    },
+    {
+      "species": "KEITH",
+      "stage": 1,
+      "key": "keith_stage_01",
+      "directory": "models/keith/stage_01",
+      "bodyMeshCount": 6,
+      "triangles": 1440,
+      "bounds": [
+        0.9460002183914185,
+        0.6821000576019287,
+        1.1160000562667847
+      ],
+      "rigged": false,
+      "objVertices": 1332,
+      "objTriangles": 2640
+    },
+    {
+      "species": "KEITH",
+      "stage": 2,
+      "key": "keith_stage_02",
+      "directory": "models/keith/stage_02",
+      "bodyMeshCount": 7,
+      "triangles": 1680,
+      "bounds": [
+        1.386000394821167,
+        0.7929999828338623,
+        1.1460000276565552
+      ],
+      "rigged": false,
+      "objVertices": 1554,
+      "objTriangles": 3080
+    },
+    {
+      "species": "KEITH",
+      "stage": 3,
+      "key": "keith_stage_03",
+      "directory": "models/keith/stage_03",
+      "bodyMeshCount": 17,
+      "triangles": 4080,
+      "bounds": [
+        1.5160002708435059,
+        0.8160001039505005,
+        1.5959999561309814
+      ],
+      "rigged": false,
+      "objVertices": 3774,
+      "objTriangles": 7480
+    },
+    {
+      "species": "DONNY",
+      "stage": 1,
+      "key": "donny_stage_01",
+      "directory": "models/donny/stage_01",
+      "bodyMeshCount": 3,
+      "triangles": 840,
+      "bounds": [
+        1.0360000133514404,
+        0.40063774585723877,
+        1.0360000133514404
+      ],
+      "rigged": false,
+      "objVertices": 804,
+      "objTriangles": 1600
+    },
+    {
+      "species": "DONNY",
+      "stage": 2,
+      "key": "donny_stage_02",
+      "directory": "models/donny/stage_02",
+      "bodyMeshCount": 7,
+      "triangles": 1480,
+      "bounds": [
+        1.315999984741211,
+        0.48585939407348633,
+        1.6109999418258667
+      ],
+      "rigged": false,
+      "objVertices": 1424,
+      "objTriangles": 2800
+    },
+    {
+      "species": "DONNY",
+      "stage": 3,
+      "key": "donny_stage_03",
+      "directory": "models/donny/stage_03",
+      "bodyMeshCount": 11,
+      "triangles": 2560,
+      "bounds": [
+        1.4160000085830688,
+        1.4159998893737793,
+        1.6109999418258667
+      ],
+      "rigged": false,
+      "objVertices": 2450,
+      "objTriangles": 4840
+    },
+    {
+      "species": "DONNY",
+      "stage": 4,
+      "key": "donny_stage_04",
+      "directory": "models/donny/stage_04",
+      "bodyMeshCount": 20,
+      "triangles": 4200,
+      "bounds": [
+        1.5240000486373901,
+        1.4159998893737793,
+        1.6109999418258667
+      ],
+      "rigged": false,
+      "objVertices": 4050,
+      "objTriangles": 7960
+    },
+    {
+      "species": "YOONI",
+      "stage": 1,
+      "key": "yooni_stage_01",
+      "directory": "models/yooni/stage_01",
+      "bodyMeshCount": 12,
+      "triangles": 2342,
+      "bounds": [
+        0.6560001373291016,
+        0.6490000486373901,
+        1.0210000276565552
+      ],
+      "rigged": false,
+      "objVertices": 2214,
+      "objTriangles": 4356
+    },
+    {
+      "species": "YOONI",
+      "stage": 2,
+      "key": "yooni_stage_02",
+      "directory": "models/yooni/stage_02",
+      "bodyMeshCount": 13,
+      "triangles": 2822,
+      "bounds": [
+        1.3160001039505005,
+        1.3160001039505005,
+        1.5449999570846558
+      ],
+      "rigged": false,
+      "objVertices": 2712,
+      "objTriangles": 5356
+    },
+    {
+      "species": "YOONI",
+      "stage": 3,
+      "key": "yooni_stage_03",
+      "directory": "models/yooni/stage_03",
+      "bodyMeshCount": 17,
+      "triangles": 3462,
+      "bounds": [
+        1.3160001039505005,
+        1.3160001039505005,
+        1.8250000476837158
+      ],
+      "rigged": false,
+      "objVertices": 3332,
+      "objTriangles": 6556
+    },
+    {
+      "species": "YOONI",
+      "stage": 4,
+      "key": "yooni_stage_04",
+      "directory": "models/yooni/stage_04",
+      "bodyMeshCount": 22,
+      "triangles": 4124,
+      "bounds": [
+        1.7352451086044312,
+        1.6160000562667847,
+        1.8985999822616577
+      ],
+      "rigged": false,
+      "objVertices": 3992,
+      "objTriangles": 7832
+    },
+    {
+      "species": "MEEP",
+      "stage": 1,
+      "key": "meep_stage_01",
+      "directory": "models/meep/stage_01",
+      "bodyMeshCount": 6,
+      "triangles": 1120,
+      "bounds": [
+        0.7160001993179321,
+        0.6380000114440918,
+        0.8806415796279907
+      ],
+      "rigged": false,
+      "objVertices": 1064,
+      "objTriangles": 2080
+    },
+    {
+      "species": "MEEP",
+      "stage": 2,
+      "key": "meep_stage_02",
+      "directory": "models/meep/stage_02",
+      "bodyMeshCount": 14,
+      "triangles": 2400,
+      "bounds": [
+        0.8350000977516174,
+        0.6380000114440918,
+        1.5656416416168213
+      ],
+      "rigged": false,
+      "objVertices": 2304,
+      "objTriangles": 4480
+    },
+    {
+      "species": "MEEP",
+      "stage": 3,
+      "key": "meep_stage_03",
+      "directory": "models/meep/stage_03",
+      "bodyMeshCount": 18,
+      "triangles": 3040,
+      "bounds": [
+        0.9760002493858337,
+        0.7960000038146973,
+        1.5656416416168213
+      ],
+      "rigged": false,
+      "objVertices": 2924,
+      "objTriangles": 5680
+    },
+    {
+      "species": "MEEP",
+      "stage": 4,
+      "key": "meep_stage_04",
+      "directory": "models/meep/stage_04",
+      "bodyMeshCount": 26,
+      "triangles": 4320,
+      "bounds": [
+        0.9760002493858337,
+        0.7960000038146973,
+        1.965641736984253
+      ],
+      "rigged": false,
+      "objVertices": 4164,
+      "objTriangles": 8080
+    },
+    {
+      "species": "ELLIE",
+      "stage": 1,
+      "key": "ellie_stage_01",
+      "directory": "models/ellie/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1680,
+      "bounds": [
+        0.7960001826286316,
+        0.8090000152587891,
+        1.0560001134872437
+      ],
+      "rigged": false,
+      "objVertices": 1554,
+      "objTriangles": 3080
+    },
+    {
+      "species": "ELLIE",
+      "stage": 2,
+      "key": "ellie_stage_02",
+      "directory": "models/ellie/stage_02",
+      "bodyMeshCount": 9,
+      "triangles": 2160,
+      "bounds": [
+        1.5760002136230469,
+        0.8090000152587891,
+        1.50600004196167
+      ],
+      "rigged": false,
+      "objVertices": 1998,
+      "objTriangles": 3960
+    },
+    {
+      "species": "ELLIE",
+      "stage": 3,
+      "key": "ellie_stage_03",
+      "directory": "models/ellie/stage_03",
+      "bodyMeshCount": 15,
+      "triangles": 3600,
+      "bounds": [
+        1.6260002851486206,
+        0.9963089227676392,
+        1.803817868232727
+      ],
+      "rigged": false,
+      "objVertices": 3374,
+      "objTriangles": 6680
+    },
+    {
+      "species": "ELLIE",
+      "stage": 4,
+      "key": "ellie_stage_04",
+      "directory": "models/ellie/stage_04",
+      "bodyMeshCount": 20,
+      "triangles": 4920,
+      "bounds": [
+        1.7160001993179321,
+        1.4160001277923584,
+        1.803817868232727
+      ],
+      "rigged": false,
+      "objVertices": 4622,
+      "objTriangles": 9160
+    },
+    {
+      "species": "TUTI",
+      "stage": 1,
+      "key": "tuti_stage_01",
+      "directory": "models/tuti/stage_01",
+      "bodyMeshCount": 6,
+      "triangles": 1440,
+      "bounds": [
+        0.9360002279281616,
+        0.7919999957084656,
+        0.8560000061988831
+      ],
+      "rigged": false,
+      "objVertices": 1332,
+      "objTriangles": 2640
+    },
+    {
+      "species": "TUTI",
+      "stage": 2,
+      "key": "tuti_stage_02",
+      "directory": "models/tuti/stage_02",
+      "bodyMeshCount": 10,
+      "triangles": 2080,
+      "bounds": [
+        0.9760002493858337,
+        0.8483999967575073,
+        1.7109999656677246
+      ],
+      "rigged": false,
+      "objVertices": 1952,
+      "objTriangles": 3840
+    },
+    {
+      "species": "TUTI",
+      "stage": 3,
+      "key": "tuti_stage_03",
+      "directory": "models/tuti/stage_03",
+      "bodyMeshCount": 11,
+      "triangles": 2640,
+      "bounds": [
+        1.4660003185272217,
+        1.2727999687194824,
+        1.7760000228881836
+      ],
+      "rigged": false,
+      "objVertices": 2442,
+      "objTriangles": 4840
+    },
+    {
+      "species": "TUTI",
+      "stage": 4,
+      "key": "tuti_stage_04",
+      "directory": "models/tuti/stage_04",
+      "bodyMeshCount": 13,
+      "triangles": 2800,
+      "bounds": [
+        1.4660003185272217,
+        1.2727999687194824,
+        1.7760000228881836
+      ],
+      "rigged": false,
+      "objVertices": 2618,
+      "objTriangles": 5160
+    },
+    {
+      "species": "YUYO",
+      "stage": 1,
+      "key": "yuyo_stage_01",
+      "directory": "models/yuyo/stage_01",
+      "bodyMeshCount": 11,
+      "triangles": 2262,
+      "bounds": [
+        0.81600022315979,
+        0.7321000099182129,
+        0.9714095592498779
+      ],
+      "rigged": false,
+      "objVertices": 2126,
+      "objTriangles": 4196
+    },
+    {
+      "species": "YUYO",
+      "stage": 2,
+      "key": "yuyo_stage_02",
+      "directory": "models/yuyo/stage_02",
+      "bodyMeshCount": 17,
+      "triangles": 3062,
+      "bounds": [
+        0.9145803451538086,
+        0.7321000099182129,
+        1.4964096546173096
+      ],
+      "rigged": false,
+      "objVertices": 2922,
+      "objTriangles": 5716
+    },
+    {
+      "species": "YUYO",
+      "stage": 3,
+      "key": "yuyo_stage_03",
+      "directory": "models/yuyo/stage_03",
+      "bodyMeshCount": 26,
+      "triangles": 5142,
+      "bounds": [
+        1.4160001277923584,
+        1.0620999336242676,
+        1.9510000944137573
+      ],
+      "rigged": false,
+      "objVertices": 4884,
+      "objTriangles": 9596
+    },
+    {
+      "species": "WHEELIE",
+      "stage": 1,
+      "key": "wheelie_stage_01",
+      "directory": "models/wheelie/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1178,
+      "bounds": [
+        0.7750365734100342,
+        0.749743640422821,
+        0.9883008599281311
+      ],
+      "rigged": false,
+      "objVertices": 1120,
+      "objTriangles": 2188
+    },
+    {
+      "species": "WHEELIE",
+      "stage": 2,
+      "key": "wheelie_stage_02",
+      "directory": "models/wheelie/stage_02",
+      "bodyMeshCount": 9,
+      "triangles": 2116,
+      "bounds": [
+        1.186000108718872,
+        0.8770644664764404,
+        1.5558645725250244
+      ],
+      "rigged": false,
+      "objVertices": 2022,
+      "objTriangles": 4016
+    },
+    {
+      "species": "WHEELIE",
+      "stage": 3,
+      "key": "wheelie_stage_03",
+      "directory": "models/wheelie/stage_03",
+      "bodyMeshCount": 9,
+      "triangles": 2116,
+      "bounds": [
+        1.186000108718872,
+        0.8770644664764404,
+        1.5558645725250244
+      ],
+      "rigged": false,
+      "objVertices": 2022,
+      "objTriangles": 4016
+    },
+    {
+      "species": "WHEELIE",
+      "stage": 4,
+      "key": "wheelie_stage_04",
+      "directory": "models/wheelie/stage_04",
+      "bodyMeshCount": 14,
+      "triangles": 2418,
+      "bounds": [
+        1.5532833337783813,
+        0.9771999716758728,
+        1.9973243474960327
+      ],
+      "rigged": false,
+      "objVertices": 2374,
+      "objTriangles": 4676
+    },
+    {
+      "species": "BINKY",
+      "stage": 1,
+      "key": "binky_stage_01",
+      "directory": "models/binky/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1680,
+      "bounds": [
+        0.8560001850128174,
+        0.7355999946594238,
+        0.9559999704360962
+      ],
+      "rigged": false,
+      "objVertices": 1554,
+      "objTriangles": 3080
+    },
+    {
+      "species": "BINKY",
+      "stage": 2,
+      "key": "binky_stage_02",
+      "directory": "models/binky/stage_02",
+      "bodyMeshCount": 9,
+      "triangles": 2160,
+      "bounds": [
+        1.0760002136230469,
+        0.8395999670028687,
+        1.2860000133514404
+      ],
+      "rigged": false,
+      "objVertices": 1998,
+      "objTriangles": 3960
+    },
+    {
+      "species": "BINKY",
+      "stage": 3,
+      "key": "binky_stage_03",
+      "directory": "models/binky/stage_03",
+      "bodyMeshCount": 17,
+      "triangles": 3440,
+      "bounds": [
+        1.0760002136230469,
+        0.8659999966621399,
+        1.7109999656677246
+      ],
+      "rigged": false,
+      "objVertices": 3238,
+      "objTriangles": 6360
+    },
+    {
+      "species": "BINKY",
+      "stage": 4,
+      "key": "binky_stage_04",
+      "directory": "models/binky/stage_04",
+      "bodyMeshCount": 16,
+      "triangles": 3058,
+      "bounds": [
+        1.4471344947814941,
+        0.8395999670028687,
+        1.7109999656677246
+      ],
+      "rigged": false,
+      "objVertices": 2890,
+      "objTriangles": 5668
+    },
+    {
+      "species": "PEKO",
+      "stage": 1,
+      "key": "peko_stage_01",
+      "directory": "models/peko/stage_01",
+      "bodyMeshCount": 6,
+      "triangles": 1440,
+      "bounds": [
+        0.9560002088546753,
+        0.8160001039505005,
+        0.7160000205039978
+      ],
+      "rigged": false,
+      "objVertices": 1332,
+      "objTriangles": 2640
+    },
+    {
+      "species": "PEKO",
+      "stage": 2,
+      "key": "peko_stage_02",
+      "directory": "models/peko/stage_02",
+      "bodyMeshCount": 8,
+      "triangles": 1920,
+      "bounds": [
+        1.2560003995895386,
+        0.8160001039505005,
+        1.0159999132156372
+      ],
+      "rigged": false,
+      "objVertices": 1776,
+      "objTriangles": 3520
+    },
+    {
+      "species": "PEKO",
+      "stage": 3,
+      "key": "peko_stage_03",
+      "directory": "models/peko/stage_03",
+      "bodyMeshCount": 13,
+      "triangles": 3120,
+      "bounds": [
+        1.2560003995895386,
+        0.8160001039505005,
+        1.215999960899353
+      ],
+      "rigged": false,
+      "objVertices": 2886,
+      "objTriangles": 5720
+    },
+    {
+      "species": "PEKO",
+      "stage": 4,
+      "key": "peko_stage_04",
+      "directory": "models/peko/stage_04",
+      "bodyMeshCount": 19,
+      "triangles": 4560,
+      "bounds": [
+        1.7560001611709595,
+        0.8160001039505005,
+        1.2860000133514404
+      ],
+      "rigged": false,
+      "objVertices": 4218,
+      "objTriangles": 8360
+    },
+    {
+      "species": "PYON",
+      "stage": 1,
+      "key": "pyon_stage_01",
+      "directory": "models/pyon/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1244,
+      "bounds": [
+        0.8760002851486206,
+        0.8289999961853027,
+        1.0568279027938843
+      ],
+      "rigged": false,
+      "objVertices": 1190,
+      "objTriangles": 2352
+    },
+    {
+      "species": "PYON",
+      "stage": 2,
+      "key": "pyon_stage_02",
+      "directory": "models/pyon/stage_02",
+      "bodyMeshCount": 13,
+      "triangles": 2044,
+      "bounds": [
+        1.1899749040603638,
+        0.8289999961853027,
+        1.5918279886245728
+      ],
+      "rigged": false,
+      "objVertices": 1986,
+      "objTriangles": 3872
+    },
+    {
+      "species": "PYON",
+      "stage": 3,
+      "key": "pyon_stage_03",
+      "directory": "models/pyon/stage_03",
+      "bodyMeshCount": 19,
+      "triangles": 2284,
+      "bounds": [
+        1.9861623048782349,
+        0.8289999961853027,
+        1.5918279886245728
+      ],
+      "rigged": false,
+      "objVertices": 2274,
+      "objTriangles": 4352
+    },
+    {
+      "species": "BEAK",
+      "stage": 1,
+      "key": "beak_stage_01",
+      "directory": "models/beak/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 1200,
+      "bounds": [
+        0.9760002493858337,
+        0.9160000681877136,
+        0.7459999918937683
+      ],
+      "rigged": false,
+      "objVertices": 1110,
+      "objTriangles": 2200
+    },
+    {
+      "species": "BEAK",
+      "stage": 2,
+      "key": "beak_stage_02",
+      "directory": "models/beak/stage_02",
+      "bodyMeshCount": 6,
+      "triangles": 1280,
+      "bounds": [
+        0.7360001802444458,
+        1.2293715476989746,
+        1.0560001134872437
+      ],
+      "rigged": false,
+      "objVertices": 1198,
+      "objTriangles": 2360
+    },
+    {
+      "species": "BEAK",
+      "stage": 3,
+      "key": "beak_stage_03",
+      "directory": "models/beak/stage_03",
+      "bodyMeshCount": 14,
+      "triangles": 2520,
+      "bounds": [
+        0.8170000314712524,
+        1.244800090789795,
+        1.4210001230239868
+      ],
+      "rigged": false,
+      "objVertices": 2398,
+      "objTriangles": 4680
+    },
+    {
+      "species": "SIR PAWN",
+      "stage": 1,
+      "key": "sir_pawn_stage_01",
+      "directory": "models/sir_pawn/stage_01",
+      "bodyMeshCount": 4,
+      "triangles": 960,
+      "bounds": [
+        0.916000247001648,
+        0.6760001182556152,
+        0.9859999418258667
+      ],
+      "rigged": false,
+      "objVertices": 888,
+      "objTriangles": 1760
+    },
+    {
+      "species": "SIR PAWN",
+      "stage": 2,
+      "key": "sir_pawn_stage_02",
+      "directory": "models/sir_pawn/stage_02",
+      "bodyMeshCount": 14,
+      "triangles": 2560,
+      "bounds": [
+        0.9650000333786011,
+        1.747077226638794,
+        0.9910000562667847
+      ],
+      "rigged": false,
+      "objVertices": 2438,
+      "objTriangles": 4760
+    },
+    {
+      "species": "SIR PAWN",
+      "stage": 3,
+      "key": "sir_pawn_stage_03",
+      "directory": "models/sir_pawn/stage_03",
+      "bodyMeshCount": 20,
+      "triangles": 3520,
+      "bounds": [
+        1.7160001993179321,
+        0.7940537929534912,
+        1.7410000562667847
+      ],
+      "rigged": false,
+      "objVertices": 3386,
+      "objTriangles": 6624
+    },
+    {
+      "species": "MCMUFFIN",
+      "stage": 1,
+      "key": "mcmuffin_stage_01",
+      "directory": "models/mcmuffin/stage_01",
+      "bodyMeshCount": 4,
+      "triangles": 960,
+      "bounds": [
+        1.2760003805160522,
+        0.9160000681877136,
+        0.48600006103515625
+      ],
+      "rigged": false,
+      "objVertices": 888,
+      "objTriangles": 1760
+    },
+    {
+      "species": "MCMUFFIN",
+      "stage": 2,
+      "key": "mcmuffin_stage_02",
+      "directory": "models/mcmuffin/stage_02",
+      "bodyMeshCount": 10,
+      "triangles": 2400,
+      "bounds": [
+        1.2760003805160522,
+        0.9160000681877136,
+        1.2160000801086426
+      ],
+      "rigged": false,
+      "objVertices": 2220,
+      "objTriangles": 4400
+    },
+    {
+      "species": "MCMUFFIN",
+      "stage": 3,
+      "key": "mcmuffin_stage_03",
+      "directory": "models/mcmuffin/stage_03",
+      "bodyMeshCount": 12,
+      "triangles": 2560,
+      "bounds": [
+        1.7360000610351562,
+        0.9160000681877136,
+        1.156000018119812
+      ],
+      "rigged": false,
+      "objVertices": 2396,
+      "objTriangles": 4720
+    },
+    {
+      "species": "LOUIE",
+      "stage": 1,
+      "key": "louie_stage_01",
+      "directory": "models/louie/stage_01",
+      "bodyMeshCount": 4,
+      "triangles": 800,
+      "bounds": [
+        1.0160002708435059,
+        0.7400000095367432,
+        0.5559999942779541
+      ],
+      "rigged": false,
+      "objVertices": 754,
+      "objTriangles": 1480
+    },
+    {
+      "species": "LOUIE",
+      "stage": 2,
+      "key": "louie_stage_02",
+      "directory": "models/louie/stage_02",
+      "bodyMeshCount": 7,
+      "triangles": 1520,
+      "bounds": [
+        1.4569857120513916,
+        0.7400000095367432,
+        1.4527926445007324
+      ],
+      "rigged": false,
+      "objVertices": 1420,
+      "objTriangles": 2800
+    },
+    {
+      "species": "LOUIE",
+      "stage": 3,
+      "key": "louie_stage_03",
+      "directory": "models/louie/stage_03",
+      "bodyMeshCount": 12,
+      "triangles": 2560,
+      "bounds": [
+        1.4579709768295288,
+        0.8890000581741333,
+        1.4527926445007324
+      ],
+      "rigged": false,
+      "objVertices": 2396,
+      "objTriangles": 4720
+    },
+    {
+      "species": "IRING",
+      "stage": 1,
+      "key": "iring_stage_01",
+      "directory": "models/iring/stage_01",
+      "bodyMeshCount": 19,
+      "triangles": 3920,
+      "bounds": [
+        1.076200008392334,
+        0.8660000562667847,
+        0.7110000848770142
+      ],
+      "rigged": false,
+      "objVertices": 3682,
+      "objTriangles": 7240
+    },
+    {
+      "species": "IRING",
+      "stage": 2,
+      "key": "iring_stage_02",
+      "directory": "models/iring/stage_02",
+      "bodyMeshCount": 19,
+      "triangles": 3600,
+      "bounds": [
+        1.2161223888397217,
+        0.7489999532699585,
+        1.5110000371932983
+      ],
+      "rigged": false,
+      "objVertices": 3414,
+      "objTriangles": 6680
+    },
+    {
+      "species": "IRING",
+      "stage": 3,
+      "key": "iring_stage_03",
+      "directory": "models/iring/stage_03",
+      "bodyMeshCount": 22,
+      "triangles": 4160,
+      "bounds": [
+        1.298261284828186,
+        0.8029999732971191,
+        1.7829999923706055
+      ],
+      "rigged": false,
+      "objVertices": 3946,
+      "objTriangles": 7720
+    },
+    {
+      "species": "HAZEL",
+      "stage": 1,
+      "key": "hazel_stage_01",
+      "directory": "models/hazel/stage_01",
+      "bodyMeshCount": 4,
+      "triangles": 676,
+      "bounds": [
+        1.0123978853225708,
+        0.6623978614807129,
+        0.2712644934654236
+      ],
+      "rigged": false,
+      "objVertices": 636,
+      "objTriangles": 1256
+    },
+    {
+      "species": "HAZEL",
+      "stage": 2,
+      "key": "hazel_stage_02",
+      "directory": "models/hazel/stage_02",
+      "bodyMeshCount": 9,
+      "triangles": 1556,
+      "bounds": [
+        0.8357290029525757,
+        0.5538644790649414,
+        1.3758645057678223
+      ],
+      "rigged": false,
+      "objVertices": 1478,
+      "objTriangles": 2896
+    },
+    {
+      "species": "HAZEL",
+      "stage": 3,
+      "key": "hazel_stage_03",
+      "directory": "models/hazel/stage_03",
+      "bodyMeshCount": 17,
+      "triangles": 2276,
+      "bounds": [
+        1.8081181049346924,
+        0.7560000419616699,
+        1.4108644723892212
+      ],
+      "rigged": false,
+      "objVertices": 2210,
+      "objTriangles": 4256
+    },
+    {
+      "species": "CYTO",
+      "stage": 1,
+      "key": "cyto_stage_01",
+      "directory": "models/cyto/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 1200,
+      "bounds": [
+        0.8760002851486206,
+        0.7489999532699585,
+        0.7760000228881836
+      ],
+      "rigged": false,
+      "objVertices": 1110,
+      "objTriangles": 2200
+    },
+    {
+      "species": "CYTO",
+      "stage": 2,
+      "key": "cyto_stage_02",
+      "directory": "models/cyto/stage_02",
+      "bodyMeshCount": 10,
+      "triangles": 1920,
+      "bounds": [
+        1.4205434322357178,
+        0.7990000247955322,
+        1.2710000276565552
+      ],
+      "rigged": false,
+      "objVertices": 1818,
+      "objTriangles": 3560
+    },
+    {
+      "species": "CYTO",
+      "stage": 3,
+      "key": "cyto_stage_03",
+      "directory": "models/cyto/stage_03",
+      "bodyMeshCount": 19,
+      "triangles": 3440,
+      "bounds": [
+        1.4205434322357178,
+        0.8960000276565552,
+        1.8109999895095825
+      ],
+      "rigged": false,
+      "objVertices": 3280,
+      "objTriangles": 6400
+    },
+    {
+      "species": "TEV",
+      "stage": 1,
+      "key": "tev_stage_01",
+      "directory": "models/tev/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1124,
+      "bounds": [
+        1.140160083770752,
+        0.7289999723434448,
+        0.937640905380249
+      ],
+      "rigged": false,
+      "objVertices": 1096,
+      "objTriangles": 2152
+    },
+    {
+      "species": "TEV",
+      "stage": 2,
+      "key": "tev_stage_02",
+      "directory": "models/tev/stage_02",
+      "bodyMeshCount": 15,
+      "triangles": 2524,
+      "bounds": [
+        1.1412358283996582,
+        0.8860000371932983,
+        1.4668880701065063
+      ],
+      "rigged": false,
+      "objVertices": 2430,
+      "objTriangles": 4752
+    },
+    {
+      "species": "TEV",
+      "stage": 3,
+      "key": "tev_stage_03",
+      "directory": "models/tev/stage_03",
+      "bodyMeshCount": 16,
+      "triangles": 2884,
+      "bounds": [
+        1.2160004377365112,
+        0.8860000371932983,
+        1.4668880701065063
+      ],
+      "rigged": false,
+      "objVertices": 2790,
+      "objTriangles": 5472
+    },
+    {
+      "species": "HANKY",
+      "stage": 1,
+      "key": "hanky_stage_01",
+      "directory": "models/hanky/stage_01",
+      "bodyMeshCount": 7,
+      "triangles": 1480,
+      "bounds": [
+        1.2560001611709595,
+        0.6790000200271606,
+        0.7942609786987305
+      ],
+      "rigged": false,
+      "objVertices": 1380,
+      "objTriangles": 2720
+    },
+    {
+      "species": "HANKY",
+      "stage": 2,
+      "key": "hanky_stage_02",
+      "directory": "models/hanky/stage_02",
+      "bodyMeshCount": 8,
+      "triangles": 1400,
+      "bounds": [
+        1.1540634632110596,
+        0.909000039100647,
+        1.4257657527923584
+      ],
+      "rigged": false,
+      "objVertices": 1334,
+      "objTriangles": 2600
+    },
+    {
+      "species": "HANKY",
+      "stage": 3,
+      "key": "hanky_stage_03",
+      "directory": "models/hanky/stage_03",
+      "bodyMeshCount": 8,
+      "triangles": 1720,
+      "bounds": [
+        1.636000394821167,
+        0.7890000343322754,
+        1.5357657670974731
+      ],
+      "rigged": false,
+      "objVertices": 1602,
+      "objTriangles": 3160
+    },
+    {
+      "species": "WARREN",
+      "stage": 1,
+      "key": "warren_stage_01",
+      "directory": "models/warren/stage_01",
+      "bodyMeshCount": 10,
+      "triangles": 2080,
+      "bounds": [
+        1.0560002326965332,
+        0.9589999914169312,
+        0.7610000371932983
+      ],
+      "rigged": false,
+      "objVertices": 1952,
+      "objTriangles": 3840
+    },
+    {
+      "species": "WARREN",
+      "stage": 2,
+      "key": "warren_stage_02",
+      "directory": "models/warren/stage_02",
+      "bodyMeshCount": 14,
+      "triangles": 1840,
+      "bounds": [
+        1.1221033334732056,
+        0.9589999914169312,
+        1.2360000610351562
+      ],
+      "rigged": false,
+      "objVertices": 1796,
+      "objTriangles": 3440
+    },
+    {
+      "species": "WARREN",
+      "stage": 3,
+      "key": "warren_stage_03",
+      "directory": "models/warren/stage_03",
+      "bodyMeshCount": 16,
+      "triangles": 3200,
+      "bounds": [
+        1.3160003423690796,
+        1.0160001516342163,
+        1.4810000658035278
+      ],
+      "rigged": false,
+      "objVertices": 3016,
+      "objTriangles": 5920
+    },
+    {
+      "species": "ONG",
+      "stage": 1,
+      "key": "ong_stage_01",
+      "directory": "models/ong/stage_01",
+      "bodyMeshCount": 6,
+      "triangles": 1440,
+      "bounds": [
+        1.1160004138946533,
+        1.0484000444412231,
+        0.656000018119812
+      ],
+      "rigged": false,
+      "objVertices": 1332,
+      "objTriangles": 2640
+    },
+    {
+      "species": "ONG",
+      "stage": 2,
+      "key": "ong_stage_02",
+      "directory": "models/ong/stage_02",
+      "bodyMeshCount": 10,
+      "triangles": 2400,
+      "bounds": [
+        1.4160001277923584,
+        1.0660001039505005,
+        1.1159999370574951
+      ],
+      "rigged": false,
+      "objVertices": 2220,
+      "objTriangles": 4400
+    },
+    {
+      "species": "ONG",
+      "stage": 3,
+      "key": "ong_stage_03",
+      "directory": "models/ong/stage_03",
+      "bodyMeshCount": 23,
+      "triangles": 3360,
+      "bounds": [
+        2.010221242904663,
+        1.126000165939331,
+        1.5809999704360962
+      ],
+      "rigged": false,
+      "objVertices": 3258,
+      "objTriangles": 6280
+    },
+    {
+      "species": "STEVEN",
+      "stage": 1,
+      "key": "steven_stage_01",
+      "directory": "models/steven/stage_01",
+      "bodyMeshCount": 4,
+      "triangles": 960,
+      "bounds": [
+        1.0160002708435059,
+        0.6624000072479248,
+        0.5759999752044678
+      ],
+      "rigged": false,
+      "objVertices": 888,
+      "objTriangles": 1760
+    },
+    {
+      "species": "STEVEN",
+      "stage": 2,
+      "key": "steven_stage_02",
+      "directory": "models/steven/stage_02",
+      "bodyMeshCount": 8,
+      "triangles": 1636,
+      "bounds": [
+        1.0160002708435059,
+        0.6790000200271606,
+        1.1760001182556152
+      ],
+      "rigged": false,
+      "objVertices": 1524,
+      "objTriangles": 3016
+    },
+    {
+      "species": "STEVEN",
+      "stage": 3,
+      "key": "steven_stage_03",
+      "directory": "models/steven/stage_03",
+      "bodyMeshCount": 8,
+      "triangles": 1600,
+      "bounds": [
+        1.3560004234313965,
+        1.352764368057251,
+        1.715999960899353
+      ],
+      "rigged": false,
+      "objVertices": 1508,
+      "objTriangles": 2960
+    },
+    {
+      "species": "CHIA",
+      "stage": 1,
+      "key": "chia_stage_01",
+      "directory": "models/chia/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 1200,
+      "bounds": [
+        1.0460001230239868,
+        0.812999963760376,
+        0.8560000061988831
+      ],
+      "rigged": false,
+      "objVertices": 1110,
+      "objTriangles": 2200
+    },
+    {
+      "species": "CHIA",
+      "stage": 2,
+      "key": "chia_stage_02",
+      "directory": "models/chia/stage_02",
+      "bodyMeshCount": 11,
+      "triangles": 2320,
+      "bounds": [
+        1.0460001230239868,
+        0.9889999628067017,
+        1.6610000133514404
+      ],
+      "rigged": false,
+      "objVertices": 2174,
+      "objTriangles": 4280
+    },
+    {
+      "species": "CHIA",
+      "stage": 3,
+      "key": "chia_stage_03",
+      "directory": "models/chia/stage_03",
+      "bodyMeshCount": 15,
+      "triangles": 2960,
+      "bounds": [
+        1.0460001230239868,
+        0.9960000514984131,
+        1.6610000133514404
+      ],
+      "rigged": false,
+      "objVertices": 2794,
+      "objTriangles": 5480
+    },
+    {
+      "species": "LIDDLE",
+      "stage": 1,
+      "key": "liddle_stage_01",
+      "directory": "models/liddle/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 982,
+      "bounds": [
+        0.7160001993179321,
+        0.6189999580383301,
+        1.0018284320831299
+      ],
+      "rigged": false,
+      "objVertices": 928,
+      "objTriangles": 1836
+    },
+    {
+      "species": "LIDDLE",
+      "stage": 2,
+      "key": "liddle_stage_02",
+      "directory": "models/liddle/stage_02",
+      "bodyMeshCount": 14,
+      "triangles": 2502,
+      "bounds": [
+        0.6599999666213989,
+        0.9160000085830688,
+        1.943252682685852
+      ],
+      "rigged": false,
+      "objVertices": 2390,
+      "objTriangles": 4676
+    },
+    {
+      "species": "LIDDLE",
+      "stage": 3,
+      "key": "liddle_stage_03",
+      "directory": "models/liddle/stage_03",
+      "bodyMeshCount": 14,
+      "triangles": 2502,
+      "bounds": [
+        1.0760002136230469,
+        0.9160000085830688,
+        1.943252682685852
+      ],
+      "rigged": false,
+      "objVertices": 2390,
+      "objTriangles": 4676
+    },
+    {
+      "species": "BENJAMIN",
+      "stage": 1,
+      "key": "benjamin_stage_01",
+      "directory": "models/benjamin/stage_01",
+      "bodyMeshCount": 5,
+      "triangles": 1040,
+      "bounds": [
+        1.2921385765075684,
+        0.8320000171661377,
+        0.6195220947265625
+      ],
+      "rigged": false,
+      "objVertices": 976,
+      "objTriangles": 1920
+    },
+    {
+      "species": "BENJAMIN",
+      "stage": 2,
+      "key": "benjamin_stage_02",
+      "directory": "models/benjamin/stage_02",
+      "bodyMeshCount": 7,
+      "triangles": 1160,
+      "bounds": [
+        1.6537525653839111,
+        0.9035999774932861,
+        1.1959999799728394
+      ],
+      "rigged": false,
+      "objVertices": 1112,
+      "objTriangles": 2160
+    },
+    {
+      "species": "BENJAMIN",
+      "stage": 3,
+      "key": "benjamin_stage_03",
+      "directory": "models/benjamin/stage_03",
+      "bodyMeshCount": 14,
+      "triangles": 2520,
+      "bounds": [
+        1.6734933853149414,
+        0.8160001039505005,
+        1.5410000085830688
+      ],
+      "rigged": false,
+      "objVertices": 2398,
+      "objTriangles": 4680
+    },
+    {
+      "species": "KIRK",
+      "stage": 1,
+      "key": "kirk_stage_01",
+      "directory": "models/kirk/stage_01",
+      "bodyMeshCount": 6,
+      "triangles": 1222,
+      "bounds": [
+        1.0560002326965332,
+        0.9558000564575195,
+        0.9380000233650208
+      ],
+      "rigged": false,
+      "objVertices": 1150,
+      "objTriangles": 2276
+    },
+    {
+      "species": "KIRK",
+      "stage": 2,
+      "key": "kirk_stage_02",
+      "directory": "models/kirk/stage_02",
+      "bodyMeshCount": 6,
+      "triangles": 1102,
+      "bounds": [
+        1.0560002326965332,
+        0.9558000564575195,
+        1.6397522687911987
+      ],
+      "rigged": false,
+      "objVertices": 1056,
+      "objTriangles": 2076
+    },
+    {
+      "species": "KIRK",
+      "stage": 3,
+      "key": "kirk_stage_03",
+      "directory": "models/kirk/stage_03",
+      "bodyMeshCount": 13,
+      "triangles": 2128,
+      "bounds": [
+        1.4800000190734863,
+        0.9558000564575195,
+        1.7432135343551636
+      ],
+      "rigged": false,
+      "objVertices": 2064,
+      "objTriangles": 4064
+    },
+    {
+      "species": "LINT",
+      "stage": 1,
+      "key": "lint_stage_01",
+      "directory": "models/lint/stage_01",
+      "bodyMeshCount": 14,
+      "triangles": 3360,
+      "bounds": [
+        0.5860000252723694,
+        0.609000027179718,
+        0.5676462054252625
+      ],
+      "rigged": false,
+      "objVertices": 3108,
+      "objTriangles": 6160
+    },
+    {
+      "species": "LINT",
+      "stage": 2,
+      "key": "lint_stage_02",
+      "directory": "models/lint/stage_02",
+      "bodyMeshCount": 44,
+      "triangles": 10240,
+      "bounds": [
+        1.2950880527496338,
+        0.6970000267028809,
+        1.2681853771209717
+      ],
+      "rigged": false,
+      "objVertices": 9500,
+      "objTriangles": 18800
+    },
+    {
+      "species": "LINT",
+      "stage": 3,
+      "key": "lint_stage_03",
+      "directory": "models/lint/stage_03",
+      "bodyMeshCount": 62,
+      "triangles": 14560,
+      "bounds": [
+        1.520400047302246,
+        0.7970000505447388,
+        1.607358694076538
+      ],
+      "rigged": false,
+      "objVertices": 13496,
+      "objTriangles": 26720
+    }
+  ]
+}
