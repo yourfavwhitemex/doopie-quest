@@ -10,7 +10,7 @@ It plays on desktop or phone, with no account and no install. Progress saves in 
 
 ## Play
 
-Play it online at the GitHub Pages address (see [Publish with GitHub Pages](#publish-with-github-pages)).
+Play it online at **https://doopiequest.victorianuestra.com**.
 
 To play locally, the folder has to be served over HTTP, because browsers won't load 3D models from a file opened directly:
 
@@ -56,7 +56,7 @@ Then open the address it prints (http://localhost:8000). Any static server works
 2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 3. Set **Branch** to **main** and the folder to **/ (root)**, then select **Save**.
 
-After a minute or two the game is live at `https://<your-username>.github.io/<repository-name>/` and the press kit at `.../press/`. Every push to `main` updates it.
+After a minute or two the game is live, and the press kit is at `/press/`. The `CNAME` file points the site at `doopiequest.victorianuestra.com`; that needs a DNS `CNAME` record for `doopiequest` pointing to `yourfavwhitemex.github.io`. Every push to `main` updates it.
 
 ## Project layout
 
