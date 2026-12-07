@@ -524,6 +524,7 @@ export class Battle {
         this.participants = new Set([this.player.uid]);
         return null;
       }
+      this.audio.stop(); this.audio.sfxPlay('victory'); this.view.vfxAt('player', 'confetti', { y: 2.2, scale: 1.3 });
       return 'victory';
     }
     if (this.player.hp <= 0) {

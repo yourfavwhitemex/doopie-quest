@@ -1,5 +1,13 @@
-// WebAudio synthesizer: gentle generative background music and distinct sound effects.
-// No audio files were supplied, so everything here is synthesized at runtime.
+// Sound: 8-bit music loops and sound effects from the HAP 8-Bit SFX & Music Pack (Hunter Audio Production; licensed for
+// use inside games; the pack itself is not redistributed, only the files this game plays). Species cries, footsteps
+// and anything not yet loaded fall back to the built-in WebAudio synthesizer below.
+import { assetUrl } from './assets.js';
+
+// Loop lengths in seconds (the original WAV lengths), so loops stay seamless after MP3 encoding.
+const MUSIC = { title: 7.0588, town: 66.7826, route: 85.4237, cave: 9.6, snow: 85.3333, battle: 13.2414, trainer: 26.4827 };
+const SFX_FILES = new Set(['menu', 'back', 'talk', 'encounter', 'hit', 'super', 'weak', 'miss', 'buff', 'debuff', 'status', 'throw', 'wobble',
+  'capture', 'breakout', 'heal', 'levelup', 'evolve', 'evolved', 'faint', 'item', 'run', 'bump', 'save', 'victory']);
+
 export class Audio {
   constructor() {
     this.ctx = null; this.musicVol = 0.5; this.sfxVol = 0.7; this.track = null; this.timer = null; this.step = 0;
@@ -10,11 +18,31 @@ export class Audio {
       this.ctx = new (window.AudioContext || window.webkitAudioContext)();
       this.music = this.ctx.createGain(); this.music.gain.value = this.musicVol * 0.22; this.music.connect(this.ctx.destination);
       this.sfx = this.ctx.createGain(); this.sfx.gain.value = this.sfxVol * 0.5; this.sfx.connect(this.ctx.destination);
+      this.sampleMusic = this.ctx.createGain(); this.sampleMusic.gain.value = this.musicVol * 0.6; this.sampleMusic.connect(this.ctx.destination);
+      this.sampleSfx = this.ctx.createGain(); this.sampleSfx.gain.value = this.sfxVol * 0.7; this.sampleSfx.connect(this.ctx.destination);
+      this.buffers = new Map();
+      for (const k of SFX_FILES) this.load('sfx/' + k);
       if (this.pending) { const p = this.pending; this.pending = null; this.play(p); }
     } catch (e) { console.warn('Audio unavailable', e); }
   }
-  setMusic(v) { this.musicVol = v; if (this.music) this.music.gain.value = v * 0.22; }
-  setSfx(v) { this.sfxVol = v; if (this.sfx) this.sfx.gain.value = v * 0.5; }
+  setMusic(v) { this.musicVol = v; if (this.music) { this.music.gain.value = v * 0.22; this.sampleMusic.gain.value = v * 0.6; } }
+  setSfx(v) { this.sfxVol = v; if (this.sfx) { this.sfx.gain.value = v * 0.5; this.sampleSfx.gain.value = v * 0.7; } }
+  // Loads assets/audio/<name>.mp3 once; resolves to an AudioBuffer or null if it can't be loaded.
+  load(name) {
+    if (!this.ctx) return Promise.resolve(null);
+    if (!this.buffers.has(name)) {
+      this.buffers.set(name, fetch(assetUrl(`assets/audio/${name}.mp3`)).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+        .then(b => new Promise((res, rej) => this.ctx.decodeAudioData(b, res, rej))).then(buf => (this.buffers.set(name, buf), buf)).catch(() => (this.buffers.set(name, null), null)));
+    }
+    const v = this.buffers.get(name);
+    return v instanceof Promise ? v : Promise.resolve(v);
+  }
+  playSample(name) {
+    const buf = this.buffers?.get('sfx/' + name);
+    if (!buf || buf instanceof Promise) return false;
+    const src = this.ctx.createBufferSource(); src.buffer = buf; src.connect(this.sampleSfx); src.start();
+    return true;
+  }
 
   tone(freq, dur, { type = 'triangle', vol = 0.3, at = 0, dest, slide = 0, attack = 0.01 } = {}) {
     if (!this.ctx) return;
@@ -35,6 +63,8 @@ export class Audio {
     const g = this.ctx.createGain(); g.gain.value = vol; s.connect(f); f.connect(g); g.connect(this.sfx); s.start(t);
   }
   sfxPlay(name) {
+    if (!this.ctx) return;
+    if (SFX_FILES.has(name) && this.playSample(name)) return;
     const N = n => 440 * Math.pow(2, (n - 69) / 12);
     switch (name) {
       case 'menu': this.tone(N(84), 0.07, { vol: 0.12, type: 'sine' }); break;
@@ -76,8 +106,18 @@ export class Audio {
     if (!this.ctx) { this.pending = trackId; return; }
     if (this.track === trackId) return;
     this.track = trackId; this.step = 0;
-    clearInterval(this.timer);
-    const T = TRACKS[trackId]; if (!T) return;
+    clearInterval(this.timer); this.timer = null;
+    this.stopLoop();
+    if (MUSIC[trackId]) {
+      // Start the synth version right away only if the loop isn't ready yet; swap to the loop as soon as it is.
+      const ready = this.buffers.get('music/' + trackId);
+      if (ready && !(ready instanceof Promise)) { this.startLoop(trackId, ready); return; }
+      this.load('music/' + trackId).then(buf => {
+        if (this.track !== trackId) return;
+        if (buf) { clearInterval(this.timer); this.timer = null; this.startLoop(trackId, buf); }
+      });
+    }
+    const T = TRACKS[trackId] || TRACKS.route; if (!T) return;
     const beat = 60 / T.bpm / 2;
     this.timer = setInterval(() => this.musicStep(T, beat), beat * 1000);
   }
@@ -91,7 +131,20 @@ export class Audio {
     const mel = T.melody[s % T.melody.length];
     if (mel != null) this.tone(N(mel + T.root), beat * 1.6, { type: T.lead || 'triangle', vol: 0.1, dest: this.music });
   }
-  stop() { clearInterval(this.timer); this.track = null; }
+  startLoop(trackId, buf) {
+    const src = this.ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+    src.loopStart = 0; src.loopEnd = Math.min(buf.duration, MUSIC[trackId]);
+    const g = this.ctx.createGain(); g.gain.setValueAtTime(0.0001, this.ctx.currentTime); g.gain.exponentialRampToValueAtTime(1, this.ctx.currentTime + 0.25);
+    src.connect(g); g.connect(this.sampleMusic); src.start();
+    this.loop = { src, g };
+  }
+  stopLoop() {
+    if (!this.loop) return;
+    const { src, g } = this.loop, t = this.ctx.currentTime;
+    g.gain.cancelScheduledValues(t); g.gain.setValueAtTime(g.gain.value, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.3);
+    src.stop(t + 0.35); this.loop = null;
+  }
+  stop() { clearInterval(this.timer); this.stopLoop(); this.track = null; }
 }
 const TRACKS = {
   town:   { bpm: 92, root: 60, chords: [[0, 4, 7], [5, 9, 12], [7, 11, 14], [5, 9, 12]], melody: [12, null, 16, 14, 12, null, 9, null, 7, null, 9, 12, 14, null, null, null, 17, null, 16, 14, 12, null, 14, null, 16, null, 12, null, 9, null, null, null] },

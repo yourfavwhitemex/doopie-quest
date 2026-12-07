@@ -3,6 +3,8 @@ import * as THREE from 'three';
 import { World, sparkleTexture } from './world/world.js';
 import { areaAt, GRASS_PATCHES, ENCOUNTERS, ROAM_ZONES, BUILDINGS, CAVE, BOUNDS } from './world/layout.js';
 import { CameraRig } from './camera.js';
+import { PixelRenderer } from './pixel.js';
+import { PixelWipe } from './transition.js';
 import { Input } from './input.js';
 import { Audio } from './audio.js';
 import { UI } from './ui.js';
@@ -37,9 +39,11 @@ function newState() {
 class Game {
   constructor() {
     this.canvas = document.getElementById('view');
-    this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: 'high-performance' });
+    this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: false, powerPreference: 'high-performance' });
+    this.pixel = new PixelRenderer(this.renderer, this.canvas);
+    this.wipe = new PixelWipe();
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
-    this.renderer.shadowMap.enabled = true; this.renderer.shadowMap.type = THREE.PCFShadowMap;
+    this.renderer.shadowMap.enabled = true; this.renderer.shadowMap.type = THREE.BasicShadowMap; // hard-edged pixel shadows
     this.scene = new THREE.Scene();
     this.scene.background = new THREE.Color('#d9f2ff');
     this.hemi = new THREE.HemisphereLight('#fff4fb', '#a9dcc4', 1.05);
@@ -73,8 +77,9 @@ class Game {
 
   resize() {
     const w = innerWidth, h = innerHeight;
-    this.renderer.setPixelRatio(Math.min(devicePixelRatio, isTouch ? 1.5 : 1.75));
-    this.renderer.setSize(w, h, false);
+    this.pixel.resize(w, h);
+    document.documentElement.style.setProperty('--px', this.pixel.scale + 'px'); // the interface uses the same pixel size
+    this.rig.texelRows = this.pixel.h;
     this.rig.resize(w, h); this.battleScene.resize(w, h);
   }
   applySettings(p, initial) {
@@ -332,7 +337,7 @@ class Game {
     if (this.fpsEl) { this._fc = (this._fc || 0) + 1; this._ft = (this._ft || 0) + dt; if (this._ft > 0.5) { this.fpsEl.textContent = Math.round(this._fc / this._ft) + ' fps'; this._fc = 0; this._ft = 0; } }
     if (this.inBattle) {
       this.battleScene.update(dt);
-      this.renderer.render(this.battleScene.scene, this.battleScene.camera);
+      this.pixel.render(this.battleScene.scene, this.battleScene.camera);
       return;
     }
     this.world.update(dt);
@@ -354,7 +359,7 @@ class Game {
       this.hemi.intensity += ((dark ? 0.55 : 1.05) - this.hemi.intensity) * Math.min(1, dt * 3);
       this.sun.intensity += ((dark ? 0.5 : 1.75) - this.sun.intensity) * Math.min(1, dt * 3);
     }
-    this.renderer.render(this.scene, this.rig.camera);
+    this.pixel.render(this.scene, this.rig.camera);
   }
   updateSun(p) {
     this.sun.position.set(p.x + 16, p.y + 34, p.z + 20);
@@ -546,7 +551,10 @@ class Game {
     it.obj.traverse(m => { if (m.isMesh) { if (!m.userData.origMat) m.userData.origMat = m.material; m.material = open ? (m.userData.openMat ||= Object.assign(m.material.clone(), {})) : m.userData.origMat; if (open) m.material.color.setRGB(0.75, 0.7, 0.85); } });
     it.obj.rotation.z = open ? 0 : 0; it.obj.scale.y = (open ? 0.85 : 1) * it.obj.scale.x;
   }
-  give(item, qty) { this.state.bag[item] = (this.state.bag[item] || 0) + qty; this.audio.sfxPlay('item'); }
+  give(item, qty) {
+    this.state.bag[item] = (this.state.bag[item] || 0) + qty; this.audio.sfxPlay('item');
+    if (!this.inBattle && this.player && this.world?.vfx) this.world.vfx.play('collect', this.player.position.clone().add(new THREE.Vector3(0, 0.2, 0.3)), { scale: 1.1 });
+  }
 
   async healParty(atCenter) {
     if (!this.state.party.length) return;
@@ -688,14 +696,14 @@ class Game {
   async battle(opts) {
     const S = this.state;
     if (!S.party.some(c => c.hp > 0)) return 'none';
-    this.audio.sfxPlay('encounter'); this.audio.play('battle');
+    this.audio.sfxPlay('encounter'); this.audio.play(opts.trainer ? 'trainer' : 'battle');
     this.ui.prompt(null);
-    await this.ui.fadeOut();
+    await this.wipe.cover(this.pixel.scale);
     this.inBattle = true; S.stats.battles++;
     for (const c of S.party) c._grew = c.level;
     const b = new Battle(this, opts);
     const run = b.run();
-    await sleep(60); await this.ui.fadeIn();
+    await sleep(60); await this.wipe.reveal();
     let res;
     try { res = await run; } catch (e) { console.error(e); this.ui.toast('Battle error: ' + e.message, true); res = 'escape'; this.ui.battleClose(); }
     await this.ui.fadeOut();

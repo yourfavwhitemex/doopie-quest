@@ -34,6 +34,14 @@ export class CameraRig {
     const dist = this.mode === 'persp' ? (this.curViewH / 2) / Math.tan(THREE.MathUtils.degToRad(12)) : 80;
     const off = new THREE.Vector3(0, Math.sin(this.pitch), Math.cos(this.pitch)).multiplyScalar(dist);
     const look = this.target.clone().add(new THREE.Vector3(0, 0.7, 0));
+    // Pixel snap: move the orthographic camera only in whole game pixels so the world never shimmers.
+    if (this.mode !== 'persp' && this.texelRows) {
+      const tx = this.curViewH / this.texelRows;
+      const up = new THREE.Vector3(0, Math.cos(this.pitch), -Math.sin(this.pitch));
+      const u = look.dot(up), x = look.x;
+      look.x += Math.round(x / tx) * tx - x;
+      look.addScaledVector(up, Math.round(u / tx) * tx - u);
+    }
     this.camera.position.copy(look).add(off);
     this.camera.up.set(0, 1, 0);
     this.camera.lookAt(look);

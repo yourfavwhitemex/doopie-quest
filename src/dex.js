@@ -126,14 +126,15 @@ export class Dex {
     this.stopViewer();
     const token = (this.vtok = Symbol());
     if (!this.vr) {
-      this.vr = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+      this.vr = new THREE.WebGLRenderer({ alpha: true, antialias: false });
       this.vr.outputColorSpace = THREE.SRGBColorSpace;
       this.vscene = new THREE.Scene();
       this.vscene.add(new THREE.HemisphereLight('#ffffff', '#d9cfee', 1.4));
       this.vcam = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
     }
     const W = canvas.parentElement.clientWidth || 280, H = Math.min(300, W);
-    this.vr.setPixelRatio(Math.min(devicePixelRatio, 2)); this.vr.setSize(W, H, false);
+    // 16-bit look: draw the model at about a third of the box size and let CSS scale it up in square pixels.
+    this.vr.setPixelRatio(1 / 3); this.vr.setSize(W, H, false);
     canvas.replaceWith(this.vr.domElement); this.vr.domElement.className = 'dexcanvas';
     this.vcam.aspect = W / H; this.vcam.updateProjectionMatrix();
     if (this.vmodel) this.vscene.remove(this.vmodel);

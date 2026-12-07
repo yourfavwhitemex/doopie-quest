@@ -1,6 +1,6 @@
 import json,os,sys,base64
-root=sys.argv[1]; dirs=['assets/env','assets/player','assets/food-icons','assets/portraits','assets/sheetrows','assets/npc','assets/vfx','assets/terrain','assets/ui']
-types={'.glb':'model/gltf-binary','.gltf':'model/gltf+json','.bin':'application/octet-stream','.png':'image/png','.obj':'text/plain','.mtl':'text/plain','.jpg':'image/jpeg','.webp':'image/webp'}
+root=sys.argv[1]; dirs=['assets/env','assets/player','assets/food-icons','assets/portraits','assets/sheetrows','assets/npc','assets/vfx','assets/terrain','assets/ui','assets/audio']
+types={'.glb':'model/gltf-binary','.gltf':'model/gltf+json','.bin':'application/octet-stream','.png':'image/png','.obj':'text/plain','.mtl':'text/plain','.jpg':'image/jpeg','.webp':'image/webp','.mp3':'audio/mpeg'}
 LIMIT=12*1024*1024  # raw bytes per part (~16 MB once base64-encoded)
 files=[]
 for d in dirs:

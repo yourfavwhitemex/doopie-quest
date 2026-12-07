@@ -1,4 +1,5 @@
-// Generated from PVFX Foundry pack.json (CC0). Grid sheets: 8 columns, row-major, nearest filtering.
+// Generated from PVFX Foundry pack.json (CC0), plus 'collect' and 'confetti' exported from pixelfx
+// (github.com/patch-gg/pixelfx, MIT, Copyright (c) 2026 Patch). Grid sheets: 8 columns, row-major, nearest filtering.
 export const VFX = {
 "hit": {
 "id": "impacts/hit-spark",
@@ -404,5 +405,7 @@ export const VFX = {
 "ms": 75,
 "loop": true,
 "sheet": "assets/vfx/sparkle.png"
-}
+},
+"collect": {"id": "pickups/collect-burst", "size": [112, 108], "pivot": [56, 94], "frames": 42, "ms": 33, "loop": false, "sheet": "assets/vfx/collect.png", "source": "pixelfx (patch-gg/pixelfx, MIT)"},
+"confetti": {"id": "ui/confetti", "size": [200, 140], "pivot": [100, 126], "frames": 103, "ms": 33, "loop": false, "sheet": "assets/vfx/confetti.png", "source": "pixelfx (patch-gg/pixelfx, MIT)"}
 };

@@ -58,17 +58,18 @@ The animated Doopie pack is modeled facing +Z, while the game treats −Z as "fr
 
 People and items are scaled up relative to the world, and Doopies are not. `CHAR_SCALE` (1.3) in `src/characters.js` sets the size of the explorer, townsfolk and trainers. `ITEM_SCALE` (1.35) in `src/world/world.js` sets the size of chests, signposts, food to pick up and hidden-item sparkles. In battle, the explorer is 2.0 units tall.
 
-## Branding (Doodles Agent Kit v0.4)
+## 16-bit look
 
-The interface follows the Doodles Brand Guidelines 2025, as packaged in the Doodles Agent Kit v0.4.
+The whole game is drawn as 16-bit pixel art.
 
-- **Type (BG 18–20):** Funnel Sans (Bold/Medium) for headlines and button labels; Kumbh Sans for body text, interface labels and numbers. Both are the kit's public Google Fonts builds under the SIL OFL (`assets/fonts/`, licenses included). They're embedded in `assets/fonts/fonts.css`, so they load offline. Text uses sentence or title case, and uppercase only for short labels.
-- **Colour (BG 14–16):** the nine core palette values and the BG 16 gradient pairs, set as CSS variables at the top of `style.css`. The text ink (#1C1A1F), surfaces and shadows are project choices, not source tokens.
-- **Corners (BG 23):** small elements 10 px, cards/modals 16 px, playful panels 24 px, buttons fully rounded.
-- **Logo (BG 6–9):** single-colour wordmark, aspect ratio kept, no outline and no per-letter colours. `assets/brand/doodles-wordmark-black.png` / `-white.png` were cut from the vector logo on BG page 6 of the supplied guidelines PDF. They're a **prototype stand-in until the official logo files are supplied.** The earlier multicolour outlined PNG is no longer used, because BG 9 asks for no added outlines.
-- **Title and loading screens:** the key art leads; the logo and title sit in the sky, and the actions sit on the foreground.
-
-Self-reviewed against the kit checklist; **not approved by Doodles.**
+- **Pixel renderer (`src/pixel.js`):** the 3D scene renders into a small target, about 240–300 game pixels on the short side of the screen, and the browser scales it up by a whole number with `image-rendering: pixelated`. A post pass snaps every pixel to the game's 15-bit palette (`src/data/palette.js`, 5 bits per channel like the SNES), with a light 4×4 Bayer dither, and draws 1-pixel outlines where depth jumps. The overworld camera moves in whole game pixels, so nothing shimmers. Shadows are hard-edged. It's the same pipeline for battles; the Dex viewer draws at a third of its size.
+- **Terrain:** the painted ground textures were turned into 128×128, 7-colour tiles (`tools/pixelate_terrain.py`). Each pixel shows one tile layer, with dithered borders between layers.
+- **2D art:** the title and loading art, Dex portraits, character-sheet strips and full sheets, food icons and the Dex logo were pixelated with `tools/pixelate_art.py`. Each output pixel is either outline ink or the median colour of its block, then limited to a few 15-bit colours.
+- **Interface:** Pixelify Sans and Press Start 2P (SIL OFL, embedded in `assets/fonts/fonts.css`). Frames, buttons and bars use NES.css's pixel-corner border technique (MIT), recoloured. `--px` is one game pixel, set from the renderer's scale, so the interface and the world share one pixel grid.
+- **Battle transition (`src/transition.js`):** two flashes, then a staggered diamond wipe in game pixels. It's based on the Shape mode of Universal Transition Shader (CC0).
+- **Effects:** pixel sprite sheets from PVFX Foundry (CC0), plus pixelfx's collect burst and confetti (MIT).
+- **Sound:** music loops and sound effects from the HAP 8-Bit SFX & Music Pack (Hunter Audio Production), which is licensed for use inside games. Only the 7 loops and 25 effects the game plays are included, as MP3s in `assets/audio/`; the pack itself isn't redistributed. Species cries and footsteps stay synthesized.
+- The Doodles wordmark on the title screen is kept as supplied (single colour, not pixelated), per the brand guidelines.
 
 ## Animation
 
@@ -96,7 +97,7 @@ Your hand-painted texture sets (Grass, Beach, Mud, Ice, Water, Desert, Fire Gras
 | Launch site | Fire Grass 1, scorched |
 | Water | Water 6, scrolling |
 
-Battle arenas use the matching texture for their floor. The `.jpg` files in `assets/terrain/` are 512 px copies; swap any of them to change a biome. The normal/height/AO maps aren't used, to keep the cel-shaded look. The Water_1 and Mud zips were damaged, but all their textures were recovered. Magical_Forrest_2 is identical to Magical_Forrest.
+Battle arenas use the matching texture for their floor. The `.png` files in `assets/terrain/` are 128 px, 7-colour pixel tiles made by `tools/pixelate_terrain.py`; swap any of them to change a biome. The normal/height/AO maps aren't used, to keep the cel-shaded look. The Water_1 and Mud zips were damaged, but all their textures were recovered. Magical_Forrest_2 is identical to Magical_Forrest.
 
 ## Region 2: Starfall Plateau
 
@@ -200,7 +201,7 @@ To regenerate the species data after changing the model pack:
 - **Animation:** the models are unrigged, so creatures use whole-body hops, turns, bobbing, recoil and lunges only.
 - **Environment:** trees, bushes, rocks and grass come from KayKit Forest Nature and the Kenney Mini Forest, Survival and Graveyard kits. Buildings are assembled from the Kenney Fantasy Town modular pieces. Everything is scaled uniformly to keep its proportions and texture colors.
 - **Two of your zips were damaged** (Graveyard Kit and KayKit Forest Nature Pack were truncated and missing their zip directory). All model files inside were recovered and validated. Only the archive index was lost.
-- **Not supplied, so made originally in code:** flowers (small instanced pastel flowers), most NPCs (chibi characters built from primitives; Scout Fern and Warden Sable use the kit characters), and all music and sound (synthesized with WebAudio).
+- **Not supplied, so made originally in code:** flowers (small instanced pastel flowers), most NPCs (chibi characters built from primitives; Scout Fern and Warden Sable use the kit characters), and species cries and footsteps (synthesized with WebAudio). Music and other sound effects come from the HAP 8-Bit pack.
 - **Explorer:** the mesh is static (no rig), so walking uses a whole-body bob, waddle and lean, plus a wobbling gauge needle. The glass case uses the README settings (opacity 0.17, no depth write, double-sided, render order 10).
 - **Map images:** none were attached, so the region layout is an original design. Send them and the geography can be matched.
 

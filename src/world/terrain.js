@@ -206,7 +206,7 @@ export class Terrain {
         const t = smooth(PLATEAU.z + 6, PLATEAU.z - 6, z);
         const sc = new THREE.Color().copy(C.snow).lerp(C.snow2, smooth(0.35, 0.75, n));
         w2.fill(0); w2[LY.snow] = 1;
-        if (pd < 0.8) { const q = smooth(0.8, -0.6, pd); sc.lerp(C.snowPath, q); lerpW(w2, LY.path, q * 0.8); }
+        if (pd < 0.8) { const q = smooth(0.8, -0.6, pd); sc.lerp(C.snowPath, q); lerpW(w2, LY.path, q * 0.5); } // trodden snow: mostly snow tiles, dithered path
         const cd = Math.hypot(x - R2.crater.x, z - R2.crater.z) / R2.crater.r; if (cd < 1) { const q = smooth(1, 0.6, cd); sc.lerp(C.craterIn, q); lerpW(w2, LY.crater, q); }
         const ld = Math.hypot(x - R2.launch.x, z - (R2.launch.z - 2)); if (ld < 9) lerpW(w2, LY.fire, smooth(9, 5.5, ld) * 0.55);
         if (inPond(x, z)) { sc.copy(C.ice).lerp(new THREE.Color('#d9f4fb'), n * 0.6); w2.fill(0); w2[LY.ice] = 1; }
