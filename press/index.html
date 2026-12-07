@@ -10,14 +10,14 @@
 /* VOICE: a friendly field guide, bright and calm, written for people who'll share the game
    IDEA: the explorer's notebook: key art first, then the facts, the creatures and the places
    PICTURE: the trailer and the hills key art carry it; type and cards stay quiet
-   COLOUR and TYPE: Doodles core palette on Pink Bubble grey; Funnel Sans heads, Kumbh Sans body (Doodles Brand Guidelines 2025)
+   COLOUR and TYPE: the game's 15-bit pastel palette; Pixelify Sans throughout
    LAYOUT: logo and trailer up top with the fact sheet beside, then copy, features, region, screenshots, art */
 :root{--ink:#1C1A1F;--mute:#5E5560;--bg:#F2E7EA;--card:#fff;--petal:#FFB3E6;--sorbet:#FFC897;--lemon:#FFE780;--grass:#B3FFC7;--skies:#A1E9FF;--grape:#C5C5FF;--peach:#FFEAD2;--purple:#8B8BFF;
   --r:16px;--shadow:0 10px 30px rgba(60,40,70,.12),0 2px 6px rgba(60,40,70,.06)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Kumbh Sans','Helvetica Neue',Arial,sans-serif;overflow-x:clip}
-img,video{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-family:'Funnel Sans','Helvetica Neue',Arial,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Pixelify Sans','Helvetica Neue',Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto;image-rendering:pixelated}
+h1,h2,h3{font-family:'Pixelify Sans','Helvetica Neue',Arial,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
 h2{font-size:clamp(28px,3.6vw,40px);margin:0 0 20px}
 h3{font-size:19px;margin:0 0 6px}
 p{margin:0 0 12px}
@@ -26,7 +26,7 @@ p{margin:0 0 12px}
 .hero{background:linear-gradient(180deg,#A1E9FF 0%,#C5C5FF 100%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
 .logo{width:min(560px,100%);margin:0 0 6px}
-.tag{font-family:'Funnel Sans',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);margin:0 0 22px}
+.tag{font-family:'Pixelify Sans',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);margin:0 0 22px}
 .tv{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#fff}
 .tv video{width:100%;aspect-ratio:16/9}
 .cap{font-size:14px;color:var(--mute);margin-top:10px}
@@ -39,7 +39,7 @@ p{margin:0 0 12px}
 .copy{background:var(--card);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .copy p{flex:1}
 .meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
-button{font:600 15px 'Funnel Sans',sans-serif;border:0;border-radius:999px;padding:8px 16px;background:var(--ink);color:#fff;cursor:pointer;min-height:40px}
+button{font:600 15px 'Pixelify Sans',sans-serif;border:0;border-radius:999px;padding:8px 16px;background:var(--ink);color:#fff;cursor:pointer;min-height:40px}
 button:focus-visible,a:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
 .feat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .feat li{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
@@ -47,7 +47,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--purple);outline-off
 .feat li:nth-child(6n+4){background:var(--petal)}.feat li:nth-child(6n+5){background:var(--sorbet)}.feat li:nth-child(6n+6){background:var(--grape)}
 .region{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .region>div{background:var(--card);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow)}
-.sign{display:inline-block;font:600 12px 'Kumbh Sans',sans-serif;text-transform:uppercase;letter-spacing:.08em;background:var(--grape);border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.sign{display:inline-block;font:600 12px 'Pixelify Sans',sans-serif;text-transform:uppercase;letter-spacing:.08em;background:var(--grape);border-radius:999px;padding:3px 10px;margin-bottom:8px}
 .shots-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
 .shots-head h2{margin:0}
 .shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
@@ -77,13 +77,14 @@ footer{padding:28px clamp(16px,4vw,40px) 40px;font-size:14px;color:var(--mute);t
       <dl>
         <dt>Title</dt><dd>Doopie Quest</dd>
         <dt>Genre</dt><dd>Creature collecting, turn-based battles, exploration</dd>
+        <dt>Style</dt><dd>16-bit pixel art, 8-bit chiptune music</dd>
         <dt>Platform</dt><dd>Web browser, desktop and phone</dd>
         <dt>Controls</dt><dd>WASD or arrows, Shift to run, E to talk, X for the Dex. On phones: thumbstick and on-screen buttons.</dd>
         <dt>Creatures</dt><dd>39 Doopie species, 128 forms</dd>
         <dt>Players</dt><dd>1</dd>
         <dt>Price</dt><dd>Free, no account</dd>
         <dt>Saves</dt><dd>Progress kept in the browser</dd>
-        <dt>Setting</dt><dd>A pastel 3D region of towns, meadows, forest, lake, ridge and cave, plus the snowy Starfall Plateau.</dd>
+        <dt>Setting</dt><dd>A 16-bit region of towns, meadows, forest, lake, ridge and cave, plus the snowy Starfall Plateau.</dd>
       </dl>
       <p class="pitch">An explorer with a catcher on his backpack sets out to find, raise and evolve every Doopie in the region.</p>
     </aside>
@@ -138,13 +139,13 @@ footer{padding:28px clamp(16px,4vw,40px) 40px;font-size:14px;color:var(--mute);t
   <p class="note">Please use the logo as supplied: one color, no outline, aspect ratio kept.</p>
 </div></section>
 
-<footer>Doopie Quest. Doopies, the Doodle Dude explorer and the key art are supplied by the project owner; the Doodles name and logo belong to Doodles. Environment kits by Kenney and KayKit (CC0), effects by PVFX Foundry (CC0), fonts Funnel Sans and Kumbh Sans (SIL OFL), engine Three.js (MIT).</footer>
+<footer>Doopie Quest. Doopies, the Doodle Dude explorer and the key art are supplied by the project owner; the Doodles name and logo belong to Doodles. Environment kits by Kenney and KayKit (CC0), effects by PVFX Foundry (CC0), music and sound from the HAP 8-Bit pack, fonts Pixelify Sans and Press Start 2P (SIL OFL), pixel frames after NES.css (MIT), effects from pixelfx (MIT), engine Three.js (MIT).</footer>
 
 <script>
 {
 const COPY=[
- ['One line','Doopie Quest is a pastel 3D creature-collecting adventure in your browser: catch, feed and evolve 39 species of Doopies.'],
- ['About 50 words','An explorer with a catcher on his backpack sets out across a pastel 3D region to find every Doopie. Battle wild ones in meadows, forests and caves, catch them in the glass case on your back, feed them foods they love, and evolve your party of six. Free in any browser, desktop or phone.'],
+ ['One line','Doopie Quest is a 16-bit pixel-art creature-collecting adventure in your browser: catch, feed and evolve 39 species of Doopies.'],
+ ['About 50 words','An explorer with a catcher on his backpack sets out across a 16-bit pixel-art region to find every Doopie. Battle wild ones in meadows, forests and caves, catch them in the glass case on your back, feed them foods they love, and evolve your party of six. Free in any browser, desktop or phone.'],
  ['About 100 words','Doopie Quest is a creature-collecting adventure that runs in your browser. You play a Doodles explorer whose backpack holds a catcher and a glass case. Choose Frae, Ellie or Pyon as your partner, then head out through Cloverdew Town into meadows, forest, a lake, a canyon and a glowing cave. Battle wild Doopies on a five-way affinity wheel, weaken them, and pull them into your catcher. Every species has favorite and disliked foods, so feeding matters. 39 species and 128 forms fill the Doopie Dex, and beyond the cave the snowy Starfall Plateau waits. It plays on desktop or phone, and saves in the browser.']
 ];
 const host=document.getElementById('copy');
